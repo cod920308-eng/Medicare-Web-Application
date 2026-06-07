@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <link rel="stylesheet" href="upperPart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="services.css">
+    <link rel="icon" href="favicon.png">
+</head>
+<body>
+    <header>
+        <!-- Hamburger Menu Icon -->
+<!-- <div class="hamburger" id="hamburger">
+    <i class="fa-solid fa-bars"></i>
+</div> -->
+
+        
+        <nav class="nav-bar1">
+            <a href="Home.html"><img src="Logo-removebg-preview (1).png" width="230px" height="100px" class="logo" alt="Medicare Plus Logo"></a>
+            <div class="right-side">
+            <form id="searchForm">
+                <input type="text" placeholder="Search anything you want here..." id="search" name="search"/> <i class="fa-solid fa-magnifying-glass" id="search-icon" onclick="searchB()"></i>
+            </form>
+            <div class="upper-nav">
+            <a href="health.html">Health Blogs & Tips</a>
+            <a href="register.html">Patient Registration</a>
+            <a href="#">Instructions</a>
+            </div>
+       <button class="login-btn">
+       <span> <i class="fa-solid fa-user"></i>&nbsp;&nbsp;Login</span>
+       </button>
+</div>
+        </nav>
+        <script>
+           const input = document.getElementById("search");
+           const form = document.getElementById("searchForm");
+           const searchIcon = document.getElementById("search-icon");
+
+
+            function searchB() {
+                if (input.value.trim() === "Mayo") {
+                    alert("Welcome to Mayo Clinic");
+                } else {
+                    alert("No results found for keyword " + input.value);
+                }
+            }
+
+
+            searchIcon.addEventListener("click", searchB);
+
+            
+            form.addEventListener("submit", function(e) {
+                e.preventDefault();  
+                searchB();           
+            });
+
+
+
+
+        </script>
+
+        
+
+    <nav class="navbar2">
+        <ul>
+            
+            <li class="about"><a href="about.html">What is <span class="Medicare">Medicare</span>  <span class="Plus">Plus</span></a></li>
+            <li><a href="services.html"  style="border-bottom: 4px solid #0076ba;color: #0076ba;">Our Services</a></li>
+            <li><a href="doctor.html">Doctor Details</a></li>
+            <li><a href="appointment.html">Appointment Details</a></li>
+            <li><a href="reports.html">Medical Reports</a></li>
+
+            
+            
+        </ul>
+    </nav>
+    </header>
+    <section>
+        <div class="sec-img">
+        <img src="services 2.jpg" width="100%" height="560px">
+         <div class="about-overlay">
+                 
+                <p>
+                     Comprehensive Medical Services You Can Trust
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <article class="services">
+    <h1>Explore the <span class="Medicare">Medicare</span> <span class="Plus">Plus</span> services mentioned below for your healthcare needs</h1>
+    <br>
+    <form>
+    <select id="choose">
+        <option value="" selected disabled>— Choose Category —</option>
+        <option value="ALL">All (Default)</option>
+        <option value="GHS">General Healthcare Services</option>
+        <option value="DL">Diagnosis and Laboratory</option>
+        <option value="SMS">Specialized Medical Services</option>
+        <option value="SS">Surgical Services</option>
+        <option value="PMS">Pharmacy & Medication Services</option>
+        <option value="PSC">Patient Support & Convenience</option>
+    </select>
+    </form>
+</article>
+<script>
+        
+        document.getElementById('choose').addEventListener('change', function () {
+            const targetId = this.value;               // e.g. "GHS"
+            if (!targetId) return;                     // ignore the "Choose…" option
+
+            const targetEl = document.getElementById(targetId);
+            if (!targetEl) {
+                console.warn('No element with id #' + targetId);
+                return;
+            }
+
+            // Scroll with a little offset so the header doesn't cover the title
+            const headerOffset = 80;                   // adjust to your fixed header height
+            const elementPosition = targetEl.getBoundingClientRect().top + window.pageYOffset;
+            const offsetPosition = elementPosition - headerOffset;
+
+            window.scrollTo({
+                top: offsetPosition,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+
+<br><br><br>
+    <section id="ALL">
+    
+    
+    <div class="service-dis" id="GHS">
+        <div class="img-con">
+        <img src="general.jpg" alt="que in doctor" width="600px" height="380px">
+        </div>
+        <div class="why-content">
+            <div class="h-content">
+            <h1> <span class="Medicare">General Healthcare Services</span></h1>
+            <p>
+              <b>Outpatient Consultations</b>  : Timely appointments with general physicians and specialists for accurate diagnosis, treatment, and follow-up care.<br><br>
+
+              <b>  Emergency Care :</b> 24/7 urgent care for accidents, injuries, and life-threatening conditions, ensuring immediate attention and stabilization.<br><br>
+               
+
+               <b> Preventive Check-ups :</b> Routine health screenings and wellness programs designed to detect potential issues early and maintain long-term well-being.<br>
+                
+</p>
+        </div>
+
+    </div>
+    </div>
+    
+  <br><br><br><br><br><br><br>
+    
+
+ <section id="DL">     
+    <div class="service-dis">
+        <div class="img-con">
+        <img src="diagnosis.jpg" alt="que in doctor" width="600px" height="380px">
+        </div>
+        <div class="why-content">
+            <div class="h-content">
+            <h1> <span class="Medicare">Diagnosis and Labotary</span></h1>
+            <p>
+              <b>Radiology :</b> Our radiology services use advanced imaging technology, including X-Ray, Ultrasound, CT Scan, and MRI, to provide precise diagnoses and help doctors monitor health conditions effectively.<br><br>
+
+              <b>Pathology Lab :</b> We offer comprehensive blood, urine, and tissue testing to ensure accurate diagnosis, guide treatment decisions, and support reliable medical care.</b>
+                
+</p>
+        </div>
+
+    </div>
+    </div>
+    </section>  
+<br><br><br><br><br><br><br>
+<section id="SMS">
+        <div class="service-dis">
+        <div class="img-spe">
+        <img src="woman-nurse-showing-cardiology-image-digital-tablet-letting-doctor-explain-cardiovascular-diagnosis-child-parent-assistant-holding-modern-device-with-heart-anatomy-picture.jpg" alt="specialized medical services pic" width="600px" height="380px">
+        </div>
+        <div class="why-content">
+            <div class="h-content">
+            <h1 id="category"> <span class="Medicare">Specialized Medical Services</span></h1>
+            <p>
+             <b id="service-name">Cardiology :</b><span id="description">Our cardiology team provides complete heart care, including thorough check-ups, diagnostic tests, personalized treatment, and continuous monitoring of cardiac conditions to maintain optimal heart health.</span> </b><br><br>
+
+            <b id="service-name">Pediatrics :</b><span id="description">We offer comprehensive child healthcare services, including routine check-ups, growth monitoring, immunizations, and management of common childhood illnesses to ensure healthy development.</span> </b><br><br>
+
+            <b id="service-name">Orthopedics :</b><span id="description">Expert care for bones, joints, and muscles, including fracture management, joint pain treatment, and rehabilitation programs to restore mobility and strength.</span> </b><br>
+
+           
+</p>
+        </div>
+
+        
+
+    </div>
+    </div>
+
+
+            <div class="service-dis">
+        
+        <div class="why-content">
+            <div class="h-content">
+            
+            <p>
+
+
+            <b>Gynecology & Obstetrics :</b> Complete women’s healthcare services, from routine exams and prenatal care to pregnancy management and postpartum support, ensuring the health of both mother and baby.</b><br><br>
+
+            <b>Neurology :</b> Our neurology services provide diagnosis and treatment of brain, nerve, and spinal disorders, including chronic and acute neurological conditions for patients of all ages.</b><br>
+</p>
+        </div>
+
+        
+
+    </div>
+    <div class="img-spe">
+        <img src="neurons.jpg" alt="Neurons pic" width="600px" height="380px">
+        </div>
+    </div>
+
+    </section>
+<br><br><br><br><br><br><br>
+<section id="SS">
+     <div class="service-dis">
+        <div class="img-spe">
+        <img src="surgical survices.jpg" alt="Surgical services pic" width="600px" height="380px">
+        </div>
+        <div class="why-content">
+            <div class="h-content">
+            <h1> <span class="Medicare">Surgical Services</span></h1>
+            <p>
+             <b>Minor Procedures :</b> Outpatient procedures, including stitches, mole removal, and small lesion excisions, are performed safely with minimal recovery time and patient discomfort.<br><br>
+
+                <b>Major Surgeries </b> Advanced surgical interventions, including orthopedic, cardiac, and general surgeries, are performed with modern equipment and expert care to ensure successful outcomes.
+           
+</p>
+        </div>
+
+        
+
+    </div>
+    </div>
+</section>
+
+    <br><br><br><br><br><br><br>
+    <section id="PMS">
+     <div class="service-dis">
+        <div class="img-spe">
+        <img src="Pharmacy.jpg" alt="Pharmacy Pic" width="600px" height="380px">
+        </div>
+        <div class="why-content">
+            <div class="h-content">
+            <h1> <span class="Medicare">Pharmacy and Medical Services</span></h1>
+            <p>
+           <b>In-House Pharmacy :</b>  A fully stocked pharmacy ensures prompt access to essential and specialized medicines for all patients.<br><br>
+
+           <b>Medication Counseling :</b>  Our experts provide guidance on proper medication usage, correct dosage, and potential side effects to guarantee safe and effective treatment.<br><br>
+           
+</p>
+        </div>
+
+        
+
+    </div>
+    </div>
+</section>
+        <br><br><br><br><br><br><br>
+        <section id="PSC">
+     <div class="service-dis">
+        <div class="img-spe">
+        <img src="sup.jpg" alt="Pharmacy Pic" width="600px" height="380px">
+        </div>
+        <div class="why-content">
+            <div class="h-content">
+            <h1> <span class="Medicare">Patient Support & Convenience</span></h1>
+            <p>
+          <b>Easy Appointment System –</b>  Our user-friendly online and offline booking options allow patients to schedule consultations quickly and efficiently.<br><br>
+
+          <b> Home Care Services –</b>  Nursing and medical support delivered at home for patients who cannot visit the hospital or require continuous care, ensuring comfort and recovery in familiar surroundings.<br><br>
+           
+</p>
+        </div>
+
+        
+
+    </div>
+    </div>
+    </section>
+
+    </section>
+
+    <br>
+    <div class="social-media"><div class="media"><i class="fa-brands fa-youtube"></i> <i class="fa-brands fa-facebook-f"></i> <i class="fa-brands fa-instagram"></i> <i class="fa-brands fa-tiktok"></i><i class="fa-brands fa-whatsapp"></i></div></div> 
+<br><br>
+<footer>
+     <div class="footer-content">
+      <div class="medicare-content"><h1><a href="Home.html"> Medicare Plus</a></h1>
+      <p>Medicare Plus Health Care is committed to providing reliable, compassionate, and high-quality medical services. We ensure every patient receives the best 
+        care and support for a healthier tomorrow.
+       <br>
+        <!-- <button class="reg-f"><span>Register Now</span></button> -->
+    </p>
+      
+
+
+     </div>
+     <div class="f-nav"><p>Navigations</p>
+        <div class="nav-list">
+        <ul>
+            <li><a href="about.html">What is Medicare Plus</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="doctor.html">Doctor Details</a></li>
+            <li><a href="appointment.html">Appointment Details</a></li>
+            <li><a href="reposts.html">Medical Reports</a></li>
+            
+        </ul>
+        <ul>
+              <li><a href="health.html">Health & Blog Tips</a></li>
+            <li><a href="register.html">Patient Registration</a></li>
+            <li><a href="#">Instructions</a></li>
+            <li><a href="privacy.html">Privacy and Policy</a></li>
+            <li><a href="terms.html">Terms and Services</a></li>
+
+           
+            
+        </ul>
+        </div>
+     </div>
+    
+     <div class="contact">
+        <h2>Reach us Below</h2>
+        <p><i class='fas fa-map-marker-alt'></i> No 102/1 Main Street Kandy<br><br>
+        <i class='fas fa-map-marker-alt'></i> No 82 King Street Colombo<br><br>
+        <i class="fa-solid fa-phone"></i> 081 426 7751 / 081 741 6747<br><br>
+        <a href="#"><i class="fa-solid fa-envelope"></i> MedicarePlus02@gmail.com</p></a> <br><br>
+     </div>
+     
+
+     </div>
+     <div class="line"></div>
+<div class="lst-footer"><p>&copy; 2025 Medicare Plus Private Health Care Center  All Right Reserved.</p></div>
+</footer>
+
+</body>
+</html>
+
+

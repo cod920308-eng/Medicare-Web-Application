@@ -1,0 +1,504 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+    
+}
+
+
+
+
+article{
+    margin: 50px;
+}
+article h1{
+    font-family: Roboto, sans-serif;
+    color: #555;
+    text-align: center;
+    margin-bottom: 0px;
+}
+.Medicare{
+    color: #0076ba;
+}
+.Plus{
+    color: #65af56;
+}
+.since-para{
+    font-family: Roboto, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    justify-self: center;
+    display: flex;
+    width: 500px;
+    line-height: 1.4;
+    margin-top: 0px;
+    
+    
+}
+.since-content{
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    margin-top: 20px;
+    
+  
+}
+
+.since-content img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    
+}
+.vm-container{
+    font-family: Roboto, sans-serif;
+    display: flex;
+    gap: 60px;
+    justify-self: center;
+}
+.vm-container img{
+    margin-top: 20px;
+}
+.m-pic{
+    margin-bottom: 0px;
+}
+.content{
+    max-width: 86%;
+    justify-self: center;
+    
+}
+.vission{
+    width: 500px;
+    text-align: center;
+    justify-self: center;
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.622); 
+    border-radius: 12px;
+    height: 500px;
+    border-top: 1px solid rgba(0, 0, 0, 0.245);
+    
+}
+.vission:hover{
+    transform: scale(1.02);
+    transition: transform 0.5s ease;
+}
+.vission h2{
+    color: #0076ba;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.v-state{
+    font-size: 35px;
+    /* color: #555; */
+    margin-top: 15px;
+    margin-bottom: 0px;
+    
+}
+.para{
+    font-size: 18px;
+    width: 84%;
+    justify-self: center;
+    color: #555;
+}
+.vission button{
+    width: 160px;
+    height: 45px;
+    border-radius: 12px;
+    color: #0076ba;
+    border: 2px solid #0076ba;
+}
+.vission button:hover a{
+    color: white;
+    font-weight: bold;
+    border: none;
+    
+}
+.vission a{
+    text-decoration: none;
+    color: #0076ba;
+}
+
+.vission:hover{
+    border: 2px solid #0076ba;
+}
+
+
+.m-content{
+    max-width: 86%;
+    justify-self: center;
+    
+}
+.mission{
+    width: 500px;
+    text-align: center;
+    justify-self: center;
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.622); 
+    border-radius: 12px;
+    height: 500px;
+    border-top: 1px solid rgba(0, 0, 0, 0.245);
+    transition: transform 0.5s ease;
+    
+}
+.mission:hover{
+    transform: scale(1.02);
+    
+}
+.mission h2{
+    color: #65af56;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.m-state{
+    font-size: 35px;
+    /* color: #555; */
+    margin-top: 15px;
+    margin-bottom: 0px;
+    
+}
+.m-para{
+    font-size: 18px;
+    width: 84%;
+    justify-self: center;
+    color: #555;
+}
+.mission button{
+    width: 160px;
+    height: 45px;
+    border-radius: 12px;
+    color: #65af56;
+    border: 2px solid #65af56;
+    
+}
+.mission button a{
+    text-decoration: none;
+    color: #65af56;
+}
+.mission button:hover a{
+    color: white;
+    font-weight: bold;
+    border: none;
+    
+}
+
+.mission:hover{
+    border: 2px solid #65af56;
+}
+
+
+
+
+.mis-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #65af56;
+  transform: translateX(-100%); 
+  transition: transform 0.4s ease;
+  z-index: 0;
+}
+
+
+.mis-btn:hover::before {
+  transform: translateX(0);
+  
+}
+
+
+.mis-btn:not(:hover)::before {
+  transform: translateX(-100%);
+  
+}
+
+
+.mis-btn span {
+  position: relative;
+  z-index: 1;
+}
+.mis-btn:hover{
+    font-weight: bold;
+    color: white;
+}
+
+
+.why-content{
+    width: 40%;
+    font-family: Roboto, sans-serif;
+    
+    
+    
+    
+}
+.h-content{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.why-content h1{
+    color: #555;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    
+    
+
+}
+
+.why-content p{
+    width: 98%;
+    font-size: 20px;
+    line-height: 1.4;
+
+}
+.why{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+.list{
+    list-style: none;
+    margin-top: 0px;
+    
+}
+.e-sum{
+    margin-bottom: 0px;
+    margin-top: 10px;
+}
+.why ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    list-style-position: inside;
+    
+    font-size: 20px;
+    
+}
+.lower-sec-h1{
+    color: #555;
+    font-family: Roboto, sans-serif;
+    font-size: 50px;
+    text-align: center;
+}
+.Hotline{
+    margin-top: 10px;
+    
+    
+}
+.Hotline a{
+    text-decoration: none;
+    color: black;
+    
+
+
+}
+.Hotline i a{
+    color: #555;
+}
+
+.gmail:hover{
+    color: #0076ba;
+
+}
+.Hotline a:hover{
+    color: #0076ba;
+}
+.Hotline a:hover i{
+    color: #0076ba;
+}
+
+.team-overlay p {
+    font-size: 56px;
+    font-family: Source Sans Pro, Roboto, sans-serif;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    color: white;
+    font-weight: 900;
+    align-content: center;
+    
+    text-align: center;
+    
+}
+.team-overlay{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.778), rgba(0, 0, 0, 0)); 
+    
+    
+               
+   
+    
+    
+}
+.team-container{
+    height: auto;
+    width: 100%;
+    position: relative;
+}
+
+
+footer{
+    font-family: Roboto, sans-serif;
+    /* width: 100%;
+    height: 400px;
+    background-color: #0076ba;
+     */
+    
+}
+.footer-content{
+    justify-self: center;
+    display: flex;
+    gap: 80px;
+    max-width: 95%;
+    margin-bottom: 0px;
+    
+}
+
+.medicare-content p{
+    width: 450px;
+    color: #555;
+    margin-top: 10px;
+    line-height: 1.4;
+}
+.media{
+    display: flex;
+    gap: 50px;
+    font-size: 45px;
+    color: #555;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.media i:hover{
+    color: #0076ba;
+}
+.social-media{
+    background-color: #f5f5f5;
+    width: 100%;
+    height: 80px;
+}
+.social-media i{
+    cursor: pointer;
+   
+    
+}
+
+footer h1{
+    color: #555;
+    font-weight: bold;
+    font-size: 25px
+    
+}
+footer h1 a{
+    text-decoration: none;
+    color: #555;
+}
+.f-nav{
+    color: #555;
+    font-size: 25px;
+    font-weight: bold
+}
+.nav-list{
+    display: flex;
+    gap: 30px;
+}
+.nav-list ul{
+    list-style: none;
+    font-size: 17px;
+    color: #555;
+    font-weight: normal;
+    margin-top: 10px;
+    line-height: 1.9;
+    padding-left: 0;
+    margin-left: 0;
+    
+    
+    
+}
+
+.nav-list ul li a{
+    text-decoration: none;
+    color: #555;
+}
+.footer-content ul li a:hover{
+    color: #0076ba;
+}
+.nav-list ul li{
+    cursor: pointer;
+}
+.f-nav p{
+    
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+.contact p{
+    font-family: Roboto, sans-serif;
+    color: #555;
+    margin-top: 10px;
+}
+.contact h2{
+    font-size: 25px;
+    color: #555;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.contact a{
+    text-decoration: none;
+    color: #555;
+}
+.contact a:hover{
+    color: #0076ba;
+}
+.medicare-content h1{
+    font-size: 25px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+.line{
+    width: 78%;
+    justify-self: center;
+    height: 2px;
+    background-color: #5555554f;
+    margin-bottom: 0px;
+    
+   
+}
+.reg-f{
+    color: #555;
+    border: 2px solid #555;
+    width:  150px;
+    height: 35px;
+    border-radius: 12px;
+    margin-top: 45px;
+    
+}
+.reg-f:hover{
+    border-color: #0076ba;
+}
+.lst-footer p{
+    font-family: Roboto, sans-serif;
+    justify-content: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    
+}
+.lst-footer{
+    width: 100%;
+    background-color: #f5f5f5;
+    height: 80px;
+    margin-top: 0px;
+}
+
+
+
+

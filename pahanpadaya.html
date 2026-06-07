@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idiot Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Comic Sans MS", cursive, sans-serif;
+            background: radial-gradient(circle, #ffefba, #ffffff);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .container {
+            border: 5px dashed #ff6347;
+            padding: 2rem;
+            max-width: 500px;
+            background-color: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #ff1493;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        button {
+            background-color: #00bcd4;
+            border: none;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            margin-top: 1.5rem;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 999px;
+            transition: transform 0.2s ease;
+        }
+
+        button:hover {
+            transform: scale(1.1) rotate(-2deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome, Certified Idiot!</h1>
+        <p>
+            You have officially reached the dumbest corner of the internet.
+            There are no prizes, no secrets, and definitely no intelligence required.
+        </p>
+        <p>
+            Keep clicking the pointless button below to confirm your total commitment to being an idiot.
+        </p>
+        <button onclick="alert('Congrats! You clicked a pointless button.')">
+            Click Me Anyway
+        </button>
+    </div>
+</body>
+</html>

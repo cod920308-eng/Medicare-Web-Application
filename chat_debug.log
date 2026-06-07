@@ -1,0 +1,108 @@
+[2025-11-27 01:29:27] === NEW REQUEST ===
+[2025-11-27 01:29:27] Session userId: 4
+[2025-11-27 01:29:27] Request method: POST
+[2025-11-27 01:29:27] Raw input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:27] Parsed input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:27] From: 4, To: 52, Body: hi
+[2025-11-27 01:29:27] Attempting database connection...
+[2025-11-27 01:29:27] Database connected successfully
+[2025-11-27 01:29:27] Character set set to utf8mb4
+[2025-11-27 01:29:27] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:29:27] Statement prepared successfully
+[2025-11-27 01:29:27] Parameters bound: from_user=4 (int), to_user=52 (int), body length=2
+[2025-11-27 01:29:31] === NEW REQUEST ===
+[2025-11-27 01:29:31] Session userId: 4
+[2025-11-27 01:29:31] Request method: POST
+[2025-11-27 01:29:31] Raw input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:31] Parsed input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:31] From: 4, To: 52, Body: hi
+[2025-11-27 01:29:31] Attempting database connection...
+[2025-11-27 01:29:31] Database connected successfully
+[2025-11-27 01:29:31] Character set set to utf8mb4
+[2025-11-27 01:29:31] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:29:31] Statement prepared successfully
+[2025-11-27 01:29:31] Parameters bound: from_user=4 (int), to_user=52 (int), body length=2
+[2025-11-27 01:29:33] === NEW REQUEST ===
+[2025-11-27 01:29:33] Session userId: 4
+[2025-11-27 01:29:33] Request method: POST
+[2025-11-27 01:29:33] Raw input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:33] Parsed input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:33] From: 4, To: 52, Body: hi
+[2025-11-27 01:29:33] Attempting database connection...
+[2025-11-27 01:29:34] Database connected successfully
+[2025-11-27 01:29:34] Character set set to utf8mb4
+[2025-11-27 01:29:34] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:29:34] Statement prepared successfully
+[2025-11-27 01:29:34] Parameters bound: from_user=4 (int), to_user=52 (int), body length=2
+[2025-11-27 01:29:35] === NEW REQUEST ===
+[2025-11-27 01:29:35] Session userId: 4
+[2025-11-27 01:29:35] Request method: POST
+[2025-11-27 01:29:35] Raw input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:35] Parsed input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:35] From: 4, To: 52, Body: hi
+[2025-11-27 01:29:35] Attempting database connection...
+[2025-11-27 01:29:35] Database connected successfully
+[2025-11-27 01:29:35] Character set set to utf8mb4
+[2025-11-27 01:29:35] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:29:35] Statement prepared successfully
+[2025-11-27 01:29:35] Parameters bound: from_user=4 (int), to_user=52 (int), body length=2
+[2025-11-27 01:29:35] === NEW REQUEST ===
+[2025-11-27 01:29:35] Session userId: 4
+[2025-11-27 01:29:35] Request method: POST
+[2025-11-27 01:29:35] Raw input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:35] Parsed input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:35] From: 4, To: 52, Body: hi
+[2025-11-27 01:29:35] Attempting database connection...
+[2025-11-27 01:29:35] Database connected successfully
+[2025-11-27 01:29:35] Character set set to utf8mb4
+[2025-11-27 01:29:35] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:29:35] Statement prepared successfully
+[2025-11-27 01:29:35] Parameters bound: from_user=4 (int), to_user=52 (int), body length=2
+[2025-11-27 01:29:35] === NEW REQUEST ===
+[2025-11-27 01:29:36] Session userId: 4
+[2025-11-27 01:29:36] Request method: POST
+[2025-11-27 01:29:36] Raw input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:36] Parsed input: {"to_user":"52","body":"hi"}
+[2025-11-27 01:29:36] From: 4, To: 52, Body: hi
+[2025-11-27 01:29:36] Attempting database connection...
+[2025-11-27 01:29:36] Database connected successfully
+[2025-11-27 01:29:36] Character set set to utf8mb4
+[2025-11-27 01:29:36] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:29:36] Statement prepared successfully
+[2025-11-27 01:29:36] Parameters bound: from_user=4 (int), to_user=52 (int), body length=2
+[2025-11-27 01:30:02] === NEW REQUEST ===
+[2025-11-27 01:30:02] Session userId: 7
+[2025-11-27 01:30:02] Request method: POST
+[2025-11-27 01:30:02] Raw input: {"to_user":"41","body":"uuu"}
+[2025-11-27 01:30:02] Parsed input: {"to_user":"41","body":"uuu"}
+[2025-11-27 01:30:02] From: 7, To: 41, Body: uuu
+[2025-11-27 01:30:02] Attempting database connection...
+[2025-11-27 01:30:02] Database connected successfully
+[2025-11-27 01:30:02] Character set set to utf8mb4
+[2025-11-27 01:30:02] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:30:02] Statement prepared successfully
+[2025-11-27 01:30:02] Parameters bound: from_user=7 (int), to_user=41 (int), body length=3
+[2025-11-27 01:37:29] === NEW REQUEST ===
+[2025-11-27 01:37:29] Session userId: 7
+[2025-11-27 01:37:29] Request method: POST
+[2025-11-27 01:37:29] Raw input: {"to_user":"52","body":"hiiiii"}
+[2025-11-27 01:37:29] Parsed input: {"to_user":"52","body":"hiiiii"}
+[2025-11-27 01:37:29] From: 7, To: 52, Body: hiiiii
+[2025-11-27 01:37:29] Attempting database connection...
+[2025-11-27 01:37:29] Database connected successfully
+[2025-11-27 01:37:29] Character set set to utf8mb4
+[2025-11-27 01:37:29] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:37:29] Statement prepared successfully
+[2025-11-27 01:37:29] Parameters bound: from_user=7 (int), to_user=52 (int), body length=6
+[2025-11-27 01:40:42] === NEW REQUEST ===
+[2025-11-27 01:40:42] Session userId: 7
+[2025-11-27 01:40:42] Request method: POST
+[2025-11-27 01:40:42] Raw input: {"to_user":"52","body":"hiiii"}
+[2025-11-27 01:40:42] Parsed input: {"to_user":"52","body":"hiiii"}
+[2025-11-27 01:40:42] From: 7, To: 52, Body: hiiii
+[2025-11-27 01:40:42] Attempting database connection...
+[2025-11-27 01:40:42] Database connected successfully
+[2025-11-27 01:40:42] Character set set to utf8mb4
+[2025-11-27 01:40:42] SQL: INSERT INTO messages (from_user, to_user, body, timestamp) VALUES (?, ?, ?, NOW())
+[2025-11-27 01:40:42] Statement prepared successfully
+[2025-11-27 01:40:42] Parameters bound: from_user=7 (int), to_user=52 (int), body length=5

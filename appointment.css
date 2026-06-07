@@ -1,0 +1,277 @@
+/* Hero Section */
+.hero-section {
+  background-color: #f5f8fa;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Roboto, sans-serif;
+}
+
+.hero-content {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  color: #0076ba;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-buttons .btn {
+  text-decoration: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-right: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  
+  color: #0076ba;
+  border: 2px solid #0076ba;
+ 
+}
+
+
+
+.btn-secondary {
+  background-color: transparent;
+  color: #0076ba;
+  border: 2px solid #0076ba;
+}
+
+
+.hero-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-buttons .btn {
+    margin: 10px 5px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Center the form in the page */
+
+
+/* Form container */
+.appointment {
+    background-color: #fff;
+    padding: 40px 50px;
+    border: 3px solid #0076ba; /* Blue border */
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 500px;
+    justify-self: center;
+    font-family: Roboto, sans-serif;
+}
+
+/* Form heading */
+.appointment h1 {
+    text-align: center;
+    color: #0076ba;
+    margin-bottom: 30px;
+}
+
+/* Form labels */
+.appointment label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input fields, textarea, select */
+.appointment input,
+.appointment select,
+.appointment textarea {
+    width: 100%;
+    height: 50px;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #0076ba;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    
+}
+
+/* Input focus effect */
+.appointment input:focus,
+.appointment select:focus,
+.appointment textarea:focus {
+    border-color: #555; /* Darker blue on focus */
+    outline: none;
+   
+}
+
+/* Submit button */
+.appointment button {
+    width: 100%;
+    padding: 15px;
+    border: 3px solid #0076ba;
+    color: #0076ba;
+    font-size: 18px;
+    font-weight: bold;
+    
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+
+
+/* Responsive for smaller screens */
+@media screen and (max-width: 600px) {
+    .appointment {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
+.app-sec{
+    width: 100%;
+    height: 100%;
+    
+}
+.box{
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    width: 100%;
+    height: 2px;
+}
+
+
+/* === POPUP WITH NICE SCROLLBAR === */
+.popup-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);           /* Nice blur effect */
+    display: none;
+    justify-content: center;
+    align-items: flex-start;              /* Start from top so long forms scroll nicely */
+    padding: 20px 10px;
+    overflow-y: auto;                     /* Allows scrolling the background if needed */
+    z-index: 9999;
+}
+
+.popup-content {
+    background: white;
+    padding: 40px;
+    width: 90%;
+    max-width: 700px;                     /* Perfect size */
+    max-height: 90vh;                     /* Max 90% of screen height */
+    overflow-y: auto;                     /* THIS ENABLES SCROLL INSIDE POPUP */
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation: popupShow 0.4s ease;
+    margin-top: 5vh;
+}
+
+/* BEAUTIFUL CUSTOM SCROLLBAR (Chrome, Edge, Safari) */
+.popup-content::-webkit-scrollbar {
+    width: 10px;
+}
+
+.popup-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.popup-content::-webkit-scrollbar-thumb {
+    background: #0076ba;
+    border-radius: 10px;
+}
+
+.popup-content::-webkit-scrollbar-thumb:hover {
+    background: #005a8d;
+}
+
+/* Firefox scrollbar */
+.popup-content {
+    scrollbar-width: thin;
+    scrollbar-color: #0076ba #f1f1f1;
+}
+
+/* Close button */
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 42px;
+    color: #555;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.close-btn:hover {
+    color: #d00;
+}
+
+
+@keyframes popupShow {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+
+
+

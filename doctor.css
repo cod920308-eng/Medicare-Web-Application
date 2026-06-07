@@ -1,0 +1,172 @@
+/* Your existing CSS with modifications */
+        body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .services{
+            font-family: Roboto, sans-serif;
+            color: #555;
+            margin-top: 70px;
+            width: 95%;
+            justify-self: center;
+        }
+        
+        .services h1{
+            font-size: 35px;
+            text-align: center;
+        }
+        
+        form select{
+            font-family: Roboto, sans-serif;
+            width: 360px;
+            margin-left: 35px;
+            height: 35px;
+            border-radius: 12px;
+            padding-left: 10px;
+            color: black;
+            font-size: 16px;
+        }
+        
+        form option{
+            border-radius: 12px;
+        }
+        
+        .set{
+            border-radius: 12px;
+        }
+        
+        form select:focus{
+            outline: none;
+            border: 2px solid #0076ba;
+        }
+        
+        .subtitle{
+            text-align: center;
+        }
+        
+        #form{
+           margin-left: 105px;
+        }
+
+        .cards{
+            margin-top: 100px;
+            font-family: Roboto, sans-serif;
+            color: #555;
+            line-height: 1.2;
+            display: flex;
+            justify-content: center;
+            overflow: visible;
+            gap: 50px;
+            margin-left: 0px;
+        } 
+
+        .doctor p{
+            width: 380px;
+            font-size: 17px;
+            margin: 0 20px 0 20px; 
+            text-align: center;
+            margin-top: 0px;
+            line-height: 1.7;
+        }
+            
+        .doctor h2{
+            color: #0076ba;
+            margin-top: 10px;
+            margin-right: 20px;
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+            
+        .c{
+            color: #65af56;
+        }
+            
+        .cardB {
+            width: 180px;
+            height: 40px;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 20px;
+            color: #0076ba;
+            border: 2px solid #0076ba;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: white;
+            transition: all 0.3s ease;
+        }
+
+        .cardB:hover {
+            background-color: #0076ba;
+            color: white;
+            font-weight: bold;
+        }
+            
+        .doctor{
+            height: 650px; /* Increased height to accommodate availability info */
+            width: 425px;
+            background-color: white;
+            overflow: visible;
+            position: relative;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(0,0,0,0.15);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-bottom: 20px;
+        }
+
+        .doctor::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+        }
+        
+        .img-bg img{
+            border-radius: 50%;
+            justify-self: center;
+            display: flex;  
+            margin-top: 20px;
+            border: 2px solid #555;
+        }
+
+        .doctor:hover{
+            transform: scale(1.01);
+            transition: transform 0.6s ease;
+        } 
+              
+        .stars{
+            margin-top: 5px;
+            color: #FFD700;
+            font-weight: bold;
+        }
+        
+        .availability {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #0076ba;
+            font-weight: bold;
+            text-align: center;
+            width: 90%;
+            line-height: 1.5;
+        } 
+
+
+
+
+
+
+
+
+
+
+

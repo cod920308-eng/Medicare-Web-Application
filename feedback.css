@@ -1,0 +1,242 @@
+.pfp{
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-left: 10px;
+    cursor: pointer;
+    width: 150px;
+    height: 150px;
+    
+}
+.profile-card{
+    display: flex;
+    width: 650px;
+    height: 320px;
+    border: 2px solid #555;
+    border-radius: 12px;
+    min-height: 200px;
+    max-height: 350px;
+    
+    overflow: hidden;
+    transition: height 0.7s ease;
+    align-items: center;
+    
+}
+
+
+.stars{
+    margin-top: 5px;
+    
+    color: #FFD700;
+    font-weight: bold;
+    
+}
+.profile-card h2{
+    margin-bottom: 0px;
+    cursor: pointer;
+    
+}
+.profile p{
+    line-height: 1.4;
+    cursor: inherit;
+}
+.feedback{
+    margin-top: 0px;
+    width: 95%;
+}
+.section{
+    display: flex;
+    gap: 20px;
+    font-family: Roboto, sans-serif;
+   
+    
+}
+.feedback a{
+    color: #0076ba;
+}
+.feedback p{
+    margin-top: 5px;
+    color: #555;
+    font-size: 16px;
+    
+}
+.feedback-show h1{
+    color: #555;
+    font-size: 40px;
+    font-family: Roboto, sans-serif;
+    text-align: center;
+
+}
+
+.profile{
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: flex-start;
+    
+}
+
+
+/* Open Button */
+/* ────────────────────────────────
+   Floating Buttons – FINAL FIXED VERSION
+   ──────────────────────────────── */
+.feedback-buttons-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    z-index: 999;
+}
+
+#openFeedbackBtn,
+.clear-all-btn {
+    width: 240px;
+    padding: 13px 20px;               /* ← balanced padding */
+    text-align: center;
+    position: relative;           /* ← THIS IS THE KEY LINE */
+    background-color: #0076ba;
+    color: white;
+    padding: 13px 40px;
+    border: 3px solid #0076ba;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0, 118, 186, 0.35);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+#openFeedbackBtn:hover,
+.clear-all-btn:hover {
+    background-color: #005f99;
+    border-color: #005f99;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 118, 186, 0.5);
+}
+
+/* Optional icons */
+#openFeedbackBtn span::before   { content: "\f067"; margin-right: 10px; font-family: "Font Awesome 6 Free"; font-weight: 900; }
+.clear-all-btn span::before    { content: "\f2ed"; margin-right: 10px; font-family: "Font Awesome 6 Free"; font-weight: 900; }
+.btn-grp{
+    position: relative;
+}
+
+/* Modal Background */
+.modal-bg {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Modal Box */
+.modal-box {
+    background: white;
+    width: 430px;
+    padding: 25px;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Close Button */
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 32px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* Title */
+.modal-title {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #0076ba;
+}
+
+/* Labels */
+.label {
+    font-weight: bold;
+    display: block;
+    margin-top: 12px;
+}
+
+/* Inputs */
+.input {
+    width: 95%;
+    padding: 10px;
+    margin-top: 6px;
+    
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Textarea */
+.textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 6px;
+    font-size: 15px;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0076ba;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    height: 50px;
+  
+}
+
+.submit-btn:hover {
+    background: #005f99;
+}
+.feedback-form{
+    font-family: Roboto, sans-serif;
+}
+.feedback-form label{
+    color: #555;
+}
+
+.feedback-form select{
+    border: 3px solid #0076ba;
+    width: 100%;
+}
+.feedback-form textarea{
+    border: 3px solid #0076ba;
+
+}
+#feedbackModal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    border: 3px solid #0076ba;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+#feedbackModal.show { display: flex !important; }
+
+
+

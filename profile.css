@@ -1,0 +1,364 @@
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      background-color: #f9f9f9;
+      color: #555;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background-color: #0076ba;
+      color: #fff;
+      padding: 18px 25px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+     .sidebar a.active {
+      background-color: #0076ba;
+      color: white !important;
+    }
+
+    /* Layout wrapper */
+    .layout {
+      display: flex;
+      flex: 1;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background-color: #f1f1f1;
+      height: 905px; /* subtract topbar height */
+      padding-top: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 12px 20px;
+      text-decoration: none;
+      color: #555;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    
+    .sidebar a.active {
+      background-color: #0076ba;
+      color: #fff;
+    }
+    .sidebar a:hover{
+         background: rgba(0,0,0,0.07);
+    }
+
+    /* Main Content */
+    .main {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .section {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+.profile-pic-wrapper {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin-bottom: 20px;
+  justify-self: center;
+  display: flex;
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 3px solid #555;
+  object-fit: cover;
+  display: block;
+}
+
+.edit-icon {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background-color: #0076ba;
+  color: #fff;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.edit-icon:hover {
+  background-color: #005f91;
+  transform: scale(1.2);
+}
+
+
+    h2 {
+      color: #0076ba;
+      margin-bottom: 15px;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 10px;
+    }
+
+    .details-grid div {
+      padding: 8px 0;
+    }
+    .container{
+        margin-left: 40px;
+        
+    }
+
+
+
+        h2 {
+      color: #0076ba;
+      margin-bottom: 15px;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #0076ba;
+      color: #fff;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    /* Buttons */
+    .btn {
+      background-color: #0076ba;
+      color: #fff;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background-color: #005f91;
+    }
+
+    /* Tooltip */
+    .tooltip {
+      position: relative;
+      display: inline-block;
+      cursor: help;
+      color: #0076ba;
+    }
+
+    .tooltip .tooltiptext {
+      visibility: hidden;
+      width: 200px;
+      background-color: #555;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 5px;
+      position: absolute;
+      z-index: 1;
+      bottom: 125%; 
+      left: 50%;
+      margin-left: -100px;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .tooltip:hover .tooltiptext {
+      visibility: visible;
+      opacity: 1;
+    }
+
+
+    .container {
+      padding: 20px;
+    }
+
+    h2 {
+      color: #0076ba;
+      margin-bottom: 15px;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #0076ba;
+      color: #fff;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    /* Status badge */
+    .status {
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+      color: #fff;
+    }
+    .completed { background-color: #28a745; }
+    .upcoming { background-color: #ffc107; color: #333; }
+    .cancelled { background-color: #dc3545; }
+
+
+/* ---- FORM WRAPPER ---- */
+
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- LABEL ---- */
+#edit-form label {
+    font-weight: bold;
+    color: #555;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* ---- INPUT BOX ---- */
+.edit-inputs{
+    width: 95%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.25s ease;
+    color: #333;
+}
+#edit-form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.25s ease;
+    color: #333;
+}
+
+.edit-inputs:focus,
+#edit-form select:focus {
+    border-color: #0076ba;
+    outline: none;
+    
+}
+#edit-form input:focus{
+    border-color: #0076ba;
+}
+
+/* ---- BUTTONS ---- */
+#edit-form input[type="submit"] {
+    width: 48%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+/* Update button */
+#edit-form input[value="Update"] {
+    background: #0076ba;
+    color: white;
+}
+
+#edit-form input[value="Update"]:hover {
+    background: #005f96;
+}
+
+/* Cancel button */
+#edit-form input[value="Cancel"] {
+    background: #ddd;
+    color: #555;
+}
+
+#edit-form input[value="Cancel"]:hover {
+    background: #bbb;
+}
+
+
+
+
+/* Position the Edit button safely without affecting the <i> icon */
+.section {
+    position: relative;
+}
+
+.edit-option {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+}
+
+.edit-option button {
+    padding: 8px 18px;
+    background-color: #0076ba;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.2s ease-in-out;
+}
+
+.edit-option button:hover {
+    background-color: #005c94;
+}
+
+
+

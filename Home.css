@@ -1,0 +1,1551 @@
+/* Reset and Base Styles */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+/* DESKTOP NAVIGATION FIX */
+
+/* ==================== HAMBURGER MENU STYLES ==================== */
+.hamburger {
+    display: none; /* Hidden by default, shown on mobile */
+    flex-direction: column;
+    cursor: pointer;
+    position: fixed;
+    top: 30px;
+    right: 20px;
+    z-index: 1001;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.hamburger span {
+    height: 3px;
+    width: 25px;
+    background: #0076ba;
+    margin-bottom: 4px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.hamburger span:last-child {
+    margin-bottom: 0;
+}
+
+/* Hamburger Animation when active */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+@media (max-width: 1200px) {
+    .nav-bar1 form {
+        left: 45%;
+    }
+    input {
+        width: 350px;
+    }
+    .cards {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+    .location {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+    .footer-content {
+        gap: 50px;
+    }
+}
+
+/* Tablet - 768px to 992px */
+@media (max-width: 992px) {
+    /* Navigation adjustments */
+    .nav-bar1 form {
+        position: static;
+        transform: none;
+        margin: 20px auto;
+        width: 90%;
+    }
+    input {
+        width: 100%;
+    }
+    .right-side {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin-top: 20px;
+    }
+    .upper-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+    .login-btn {
+        margin-top: 10px;
+    }
+}
+
+/* Mobile - Below 768px */
+@media (max-width: 768px) {
+    /* SHOW hamburger menu */
+    .hamburger {
+        display: flex !important;
+    }
+    
+    /* HIDE desktop navigation elements */
+    .navbar2 {
+        display: none !important;
+    }
+    
+    .upper-nav {
+        display: none !important;
+    }
+    
+    /* Adjust logo */
+    .logo {
+        width: 180px;
+        height: auto;
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+    
+    /* Adjust nav-bar1 layout */
+    .nav-bar1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding-top: 20px;
+    }
+    
+    /* Move search form to center */
+    .nav-bar1 form {
+        width: 90%;
+        margin: 120px auto 20px auto;
+        display: flex;
+        justify-content: center;
+        position: static;
+        transform: none;
+        order: 3;
+        width: 100%;
+    }
+    
+    /* Hide the original right-side content except search */
+    .right-side {
+        display: none;
+    }
+    
+    /* Show only the hamburger */
+    .hamburger {
+        display: flex;
+        position: fixed;
+        top: 30px;
+        right: 20px;
+        z-index: 1001;
+    }
+    
+    /* Adjust search input */
+    input {
+        width: 100%;
+        font-size: 14px;
+    }
+    
+    input::placeholder {
+        font-size: 13px;
+    }
+    
+    /* Hero image overlay */
+    .image-slider img {
+        height: 400px;
+        object-fit: cover;
+    }
+    
+    .overlay {
+        height: 150px;
+        padding-bottom: 80px;
+    }
+    
+    .overlay p {
+        font-size: 32px;
+        padding: 0 20px;
+    }
+    
+    /* Text section */
+    .text_pic {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0 20px;
+    }
+    
+    .text {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .text h1 {
+        font-size: 28px;
+    }
+    
+    .text p {
+        font-size: 16px;
+        text-align: justify;
+        line-height: 1.6;
+    }
+    
+    .text button {
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    .register {
+        margin-left: 0;
+    }
+    
+    /* Cards */
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+    }
+    
+    .doctor {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .doctor img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .doctor p {
+        width: calc(100% - 40px);
+    }
+    
+    /* Emergency section */
+    .emergeny {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0 15px;
+    }
+    
+    .emergeny img {
+        width: 100%;
+        height: auto;
+        max-width: 400px;
+    }
+    
+    .emergency-txt {
+        width: 100%;
+    }
+    
+    .emergeny button {
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    .whyn {
+        margin-bottom: 10px;
+    }
+    
+    .registern {
+        margin-left: 0;
+    }
+    
+    /* Location cards */
+    .location {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+    }
+    
+    .loc-card {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+    }
+    
+    .loc-card img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .location button {
+        width: 100%;
+    }
+    
+    .colombo-overlay h2 {
+        font-size: 24px;
+        top: 50%;
+    }
+    
+    /* Feedback section */
+    .feedback-show h1 {
+        font-size: 32px;
+        padding: 0 20px;
+    }
+    
+    .profile {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+        gap: 20px;
+    }
+    
+    .profile-card {
+        width: 100%;
+        max-width: 600px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .section {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    
+    .img-column {
+        margin-bottom: 15px;
+    }
+    
+    .pfp {
+        margin-left: 0;
+    }
+    
+    .feedback {
+        width: 100%;
+        text-align: left;
+    }
+    
+    .feedback p {
+        text-align: justify;
+    }
+    
+    /* Review button */
+    .rev-button {
+        width: 90%;
+        max-width: 300px;
+    }
+    
+    .rev {
+        text-align: center;
+    }
+    
+    /* Social media */
+    .media {
+        gap: 35px;
+        font-size: 38px;
+    }
+    
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+        padding: 30px 20px;
+    }
+    
+    .medicare-content p {
+        width: 100%;
+        text-align: justify;
+    }
+    
+    .medicare-content h1 {
+        font-size: 22px;
+    }
+    
+    .f-nav {
+        font-size: 22px;
+    }
+    
+    .contact h2 {
+        font-size: 22px;
+    }
+    
+    .lst-footer p {
+        font-size: 14px;
+        padding: 0 20px;
+        text-align: center;
+    }
+    
+    /* Modal adjustments for mobile */
+    .modal {
+        width: 95%;
+        max-height: 80vh;
+        padding: 15px;
+    }
+    
+    .modal h2 {
+        font-size: 22px;
+    }
+    
+    .modal h3 {
+        font-size: 18px;
+    }
+    
+    .modal p, .modal li {
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile - Below 576px */
+@media (max-width: 576px) {
+    /* Logo smaller */
+    .logo {
+        width: 150px;
+        margin-left: 10px;
+        margin-top: 15px;
+    }
+    
+    /* Hamburger position */
+    .hamburger {
+        top: 20px;
+        right: 15px;
+    }
+    
+    /* Search bar */
+    .nav-bar1 form {
+        margin-top: 100px;
+        width: 95%;
+    }
+    
+    /* Hero section */
+    .image-slider img {
+        height: 300px;
+    }
+    
+    .overlay {
+        height: 120px;
+        padding-bottom: 60px;
+    }
+    
+    .overlay p {
+        font-size: 24px;
+    }
+    
+    /* Text section */
+    .text h1 {
+        font-size: 24px;
+    }
+    
+    .text p {
+        font-size: 15px;
+    }
+    
+    .text button {
+        font-size: 15px;
+        height: 45px;
+    }
+    
+    /* Emergency section */
+    .e-h1 {
+        font-size: 26px;
+    }
+    
+    .e-p {
+        font-size: 16px;
+    }
+    
+    .emergeny button {
+        font-size: 15px;
+        height: 45px;
+    }
+    
+    /* Location */
+    .location h1 {
+        font-size: 28px;
+    }
+    
+    .location p {
+        font-size: 16px;
+    }
+    
+    .location button {
+        font-size: 15px;
+        height: 45px;
+    }
+    
+    /* Feedback */
+    .feedback-show h1 {
+        font-size: 26px;
+    }
+    
+    .profile-card h2 {
+        font-size: 20px;
+    }
+    
+    .pfp {
+        width: 120px;
+        height: 120px;
+    }
+    
+    /* Review button */
+    .rev-button {
+        width: 95%;
+        font-size: 15px;
+        height: 45px;
+    }
+    
+    /* Social media */
+    .media {
+        gap: 25px;
+        font-size: 32px;
+    }
+    
+    .social-media {
+        height: 70px;
+    }
+    
+    /* Footer */
+    .footer-content {
+        padding: 20px 15px;
+    }
+    
+    .medicare-content h1 {
+        font-size: 20px;
+    }
+    
+    .f-nav {
+        font-size: 20px;
+    }
+    
+    .contact h2 {
+        font-size: 20px;
+    }
+    
+    .nav-list ul {
+        font-size: 15px;
+    }
+    
+    .lst-footer {
+        height: 70px;
+    }
+    
+    .lst-footer p {
+        font-size: 12px;
+    }
+    
+    /* Mobile menu adjustments */
+    .mobile-menu {
+        width: 250px;
+    }
+    
+    .mobile-menu ul li a {
+        font-size: 15px;
+        padding: 12px 20px;
+    }
+    
+    /* Instructions modal */
+    .modal#instructionsModal {
+        width: 98%;
+    }
+    
+    .instructions-header h2 {
+        font-size: 20px;
+    }
+    
+    .instructions-body {
+        padding: 15px;
+    }
+    
+    .instruction-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .instruction-number {
+        margin-bottom: 10px;
+    }
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: white;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    transition: right 0.3s ease;
+    overflow-y: auto;
+    padding-top: 80px;
+    font-family: Roboto, sans-serif;
+}
+
+.mobile-menu.active {
+    display: block;
+    right: 0;
+}
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-menu ul li {
+    border-bottom: 1px solid #eee;
+}
+
+.mobile-menu ul li a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu ul li a:hover {
+    background: #f5f5f5;
+    color: #0076ba;
+    border-bottom: 3px solid #0076ba;
+    padding-left: 30px;
+}
+
+.mobile-menu-header {
+    display: none; /* Hidden on desktop */
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #0076ba 0%, #005a8f 100%);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Mobile overlay for menu */
+.mobile-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 999;
+}
+
+.mobile-overlay.active {
+    display: block;
+}
+
+/* ==================== DESKTOP NAVIGATION ==================== */
+
+/* ==================== MEDIA QUERIES ==================== */
+
+/* Tablet - 768px to 992px */
+/* Tablet - 768px to 992px */
+
+
+/* ==================== REST OF YOUR CSS ==================== */
+/* (Keep all your existing CSS below this line - the styles for .overlay, .cards, .doctor, etc.) */
+
+.overlay p {
+    font-size: 56px;
+    font-family: Source Sans Pro, Roboto, sans-serif;
+    color: white;
+    font-weight: 900;
+    text-align: center;
+    margin: 0;
+    height: auto;
+    width: auto;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.778), rgba(0, 0, 0, 0));
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 120px;
+}
+
+.image-slider {
+    height: auto;
+    width: 100%;
+    position: relative;
+}
+
+.span-p {
+    color: #65af56;
+}
+
+.text_pic {
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    font-family: Roboto, sans-serif;
+}
+
+.text {
+    width: 40%;
+    height: 100%;
+    color: #555;
+    align-self: center;
+}
+
+.text p {
+    font-size: 20px;
+    color: black;
+    max-width: 96%;
+}
+
+.text h1 {
+    font-size: 40px;
+}
+
+.text button {
+    height: 50px;
+    border-radius: 15px;
+    width: 235px;
+    border: 3px solid #0076ba;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.why {
+    color: #0076ba;
+    font-size: 16px;
+}
+
+.register {
+    margin-left: 55px;
+    color: #0076ba;
+    font-size: 16px;
+}
+
+.why span:hover,
+.register span:hover {
+    color: white;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.cards {
+    margin-top: 70px;
+    font-family: Roboto, sans-serif;
+    color: #555;
+    line-height: 1.2;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    gap: 50px;
+    margin-left: 0px;
+}
+
+.doctor p {
+    width: 400px;
+    font-size: 17px;
+    margin: 0 20px 0 20px;
+}
+
+.doctor h1 {
+    color: #0076ba;
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.c {
+    color: #65af56;
+}
+
+.cardB {
+    width: 180px;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+    color: #0076ba;
+    border: 2px solid #0076ba;
+}
+
+.doctor {
+    height: 410px;
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.367);
+    background-color: white;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.367);
+    overflow: visible;
+    position: relative;
+    width: 400px;
+    cursor: pointer;
+}
+
+.doctor::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: rgba(0,0,0,0.367);
+}
+
+.img-bg {
+    height: 230px;
+    width: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+
+.doctor:hover {
+    transform: scale(1.01);
+    transition: transform 0.6s ease;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.367);
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.367);
+}
+
+.img-bg:hover {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.393), rgba(0, 0, 0, 0.271), rgba(0, 0, 0, 0.047));
+}
+
+.cardH, .cardP, .cardB, .cardBB {
+    margin-left: 20px;
+}
+
+.cardBB {
+    width: 180px;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+    color: white;
+    border: 3px solid transparent;
+    background-color: #0076ba;
+}
+
+.cardB:hover {
+    color: white;
+    font-weight: bold;
+}
+
+.emergeny {
+    display: flex;
+    font-family: Robot, sans-serif;
+    color: #555;
+    margin-top: 70px;
+    justify-content: center;
+    gap: 80px;
+}
+
+.emergency-txt {
+    width: 40%;
+    align-self: center;
+}
+
+.emergency-txt a {
+    text-decoration: none;
+    color: #0076ba;
+}
+
+.e-h1 {
+    color: #555;
+    margin-bottom: 10px;
+    margin-top: 0px;
+}
+
+.e-s {
+    color: #0076ba;
+}
+
+.e-p {
+    font-size: 19px;
+    max-width: 100%;
+    margin-top: 0;
+    color: black;
+}
+
+.emergeny button {
+    height: 50px;
+    border-radius: 15px;
+    width: 230px;
+    border: 3px solid #0076ba;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.whyn {
+    color: #0076ba;
+    font-size: 16px;
+}
+
+.registern {
+    margin-left: 125px;
+    justify-content: right;
+    color: #0076ba;
+    font-size: 16px;
+}
+
+.registern:hover,
+.whyn:hover {
+    color: white;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.location {
+    display: flex;
+    gap: 60px;
+    margin-top: 80px;
+    justify-content: center;
+}
+
+.location img {
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.location h1 {
+    margin-top: 0px;
+    font-family: Robot, sans-serif;
+    font-size: 35px;
+    color: #555;
+}
+
+.loc-card {
+    width: 420px;
+    height: 280px;
+    position: relative;
+}
+
+.location p {
+    font-family: Roboto, sans-serif;
+    font-size: 20px;
+}
+
+.location button {
+    height: 50px;
+    border-radius: 15px;
+    width: 230px;
+    border: 3px solid #0076ba;
+    cursor: pointer;
+    color: #0076ba;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+.location button:hover {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.colombo-overlay {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 13px;
+    background: linear-gradient(to top, rgba(12, 12, 12, 0.808), rgba(12, 12, 12, 0.485),rgba(12, 12, 12, 0.2), rgba(0, 0, 0, 0));
+}
+
+.colombo-overlay h2 {
+    font-size: 28px;
+    font-family: Source Sans Pro, Roboto, sans-serif;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    color: white;
+    font-weight: 900;
+    align-content: center;
+    z-index: 2;
+    text-align: center;
+    position: absolute;
+    top: 115px;
+}
+
+.loc-card:hover {
+    cursor: pointer;
+    transform: scale(1.01);
+    transition: transform 0.6s ease;
+}
+
+#loc1:hover {
+    transform: none;
+}
+
+.pfp {
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.profile-card {
+    display: flex;
+    width: 600px;
+    height: 200px;
+    border: 2px solid #555;
+    border-radius: 12px;
+    min-height: 200px;
+    max-height: 350px;
+    overflow: hidden;
+    transition: height 0.7s ease;
+    align-items: center;
+}
+
+.stars {
+    margin-top: 5px;
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.profile-card h2 {
+    margin-bottom: 0px;
+    cursor: pointer;
+}
+
+.feedback {
+    margin-top: 0px;
+    width: 95%;
+}
+
+.section {
+    display: flex;
+    gap: 20px;
+    font-family: Roboto, sans-serif;
+}
+
+.feedback p {
+    margin-top: 5px;
+    color: #555;
+    font-size: 16px;
+}
+
+.feedback-show h1 {
+    color: #555;
+    font-size: 40px;
+    font-family: Roboto, sans-serif;
+    text-align: center;
+}
+
+.profile {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.rev-button {
+    height: 50px;
+    border-radius: 15px;
+    width: 230px;
+    border: 3px solid #0076ba;
+    cursor: pointer;
+    color: #0076ba;
+    margin-top: 20px;
+}
+
+.rev {
+    justify-self: center;
+}
+
+footer {
+    font-family: Roboto, sans-serif;
+}
+
+.footer-content {
+    justify-self: center;
+    display: flex;
+    gap: 80px;
+    max-width: 95%;
+    margin-bottom: 0px;
+}
+
+.medicare-content p {
+    width: 450px;
+    color: #555;
+    margin-top: 10px;
+    line-height: 1.4;
+}
+
+.media {
+    display: flex;
+    gap: 50px;
+    font-size: 45px;
+    color: #555;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.media i:hover {
+    color: #0076ba;
+}
+
+.social-media {
+    background-color: #f5f5f5;
+    width: 100%;
+    height: 80px;
+}
+
+.social-media i {
+    cursor: pointer;
+}
+
+footer h1 {
+    color: #555;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+footer h1 a {
+    text-decoration: none;
+    color: #555;
+}
+
+.f-nav {
+    color: #555;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-list {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-list ul {
+    list-style: none;
+    font-size: 17px;
+    color: #555;
+    font-weight: normal;
+    margin-top: 10px;
+    line-height: 1.9;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.nav-list ul li a {
+    text-decoration: none;
+    color: #555;
+}
+
+.footer-content ul li a:hover {
+    color: #0076ba;
+}
+
+.nav-list ul li {
+    cursor: pointer;
+}
+
+.f-nav p {
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.contact p {
+    font-family: Roboto, sans-serif;
+    color: #555;
+    margin-top: 10px;
+}
+
+.contact h2 {
+    font-size: 25px;
+    color: #555;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #555;
+}
+
+.contact a:hover {
+    color: #0076ba;
+}
+
+.medicare-content h1 {
+    font-size: 25px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.line {
+    width: 78%;
+    justify-self: center;
+    height: 2px;
+    background-color: #5555554f;
+    margin-bottom: 0px;
+}
+
+.reg-f {
+    color: #555;
+    border: 2px solid #555;
+    width: 150px;
+    height: 35px;
+    border-radius: 12px;
+    margin-top: 45px;
+}
+
+.reg-f:hover {
+    border-color: #0076ba;
+}
+
+.lst-footer p {
+    font-family: Roboto, sans-serif;
+    justify-content: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.lst-footer {
+    width: 100%;
+    background-color: #f5f5f5;
+    height: 80px;
+    margin-top: 0px;
+}
+
+/* Overlay */
+#overlay {
+    position: fixed;
+    display: none;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(3px);
+    z-index: 100;
+}
+
+/* Modal base */
+.modal {
+    position: fixed;
+    display: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    background: #fff;
+    width: 450px;
+    max-width: 90%;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.25);
+    opacity: 0;
+    z-index: 101;
+    transition: 0.25s ease;
+    max-height: 500px;
+    overflow-y: scroll;
+    font-family: Roboto, sans-serif;
+    color: #555;
+}
+
+.modal h3 {
+    color: #0076ba;
+}
+
+/* Active modal */
+.modal.active {
+    display: block;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* Close (X) */
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 34px;
+    color: #555;
+}
+
+.close:hover {
+    color: #000;
+}
+
+/* Footer links */
+.footer-link {
+    color: #3a8ef6;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.modal#instructionsModal {
+    position: fixed;
+    display: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    background: #fff;
+    width: 650px;
+    max-width: 90%;
+    padding: 0;
+    border-radius: 12px;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.25);
+    opacity: 0;
+    z-index: 101;
+    transition: 0.25s ease;
+    max-height: 85vh;
+    overflow-y: scroll;
+    font-family: Roboto, sans-serif;
+    color: #555;
+}
+
+.modal#instructionsModal.active {
+    display: block;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.instructions-header {
+    background: linear-gradient(135deg, #0076ba 0%, #005a8f 100%);
+    color: white;
+    padding: 25px 30px;
+    border-radius: 12px 12px 0 0;
+    position: relative;
+}
+
+.instructions-header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.instructions-header h2 i {
+    font-size: 28px;
+}
+
+.instructions-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: white;
+    font-size: 34px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.instructions-close:hover {
+    color: #e0e0e0;
+}
+
+.instructions-body {
+    padding: 30px;
+}
+
+.instruction-intro {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border-left: 4px solid #0076ba;
+}
+
+.instruction-intro p {
+    margin: 0;
+    color: #333;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.instructions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.instruction-item {
+    background: white;
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #0076ba;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.instruction-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0, 118, 186, 0.2);
+}
+
+.instruction-number {
+    background: linear-gradient(135deg, #0076ba 0%, #005a8f 100%);
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.instruction-text {
+    flex: 1;
+}
+
+.instruction-text strong {
+    color: #0076ba;
+    font-size: 16px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.instruction-text p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.instructions-footer {
+    background: #f8f9fa;
+    padding: 20px 30px;
+    border-radius: 0 0 12px 12px;
+    text-align: center;
+    border-top: 1px solid #e0e0e0;
+}
+
+.instructions-footer p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.instructions-footer i {
+    color: #0076ba;
+    margin-right: 8px;
+}
+
+/* Scrollbar Styling */
+.modal#instructionsModal::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal#instructionsModal::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.modal#instructionsModal::-webkit-scrollbar-thumb {
+    background: #0076ba;
+    border-radius: 10px;
+}
+
+.modal#instructionsModal::-webkit-scrollbar-thumb:hover {
+    background: #005a8f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal#instructionsModal {
+        width: 95%;
+        max-height: 90vh;
+    }
+
+    .instructions-header {
+        padding: 20px;
+    }
+
+    .instructions-header h2 {
+        font-size: 22px;
+    }
+
+    .instructions-body {
+        padding: 20px;
+    }
+
+    .instruction-item {
+        padding: 15px;
+    }
+
+    .instruction-text strong {
+        font-size: 15px;
+    }
+    /* Inside @media (max-width: 768px) */
+
+/* Hide desktop search and login on mobile */
+.desktop-search {
+    display: none !important;
+}
+
+.desktop-login {
+    display: none !important;
+}
+
+/* Hide the entire right-side on mobile */
+.right-side {
+    display: none !important;
+}
+
+/* Show mobile search in menu */
+.mobile-search-container {
+    padding: 20px 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.mobile-search-container form {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.mobile-search-container input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 12px 15px;
+    font-size: 14px;
+    width: 100%;
+}
+
+.mobile-search-container button {
+    background: #0076ba;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    cursor: pointer;
+}
+
+.mobile-search-container button i {
+    font-size: 16px;
+}
+
+/* Adjust mobile menu for search bar */
+.mobile-menu {
+    padding-top: 60px; /* Reduced because search bar is inside */
+}
+}

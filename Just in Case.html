@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Details</title>
+    <link rel="stylesheet" href="upperPart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="doctor.css">
+    <link rel="icon" href="favicon.png">
+</head>
+<body>
+    <header>
+        <!-- Hamburger Menu Icon -->
+<!-- <div class="hamburger" id="hamburger">
+    <i class="fa-solid fa-bars"></i>
+</div> -->
+
+        
+        <nav class="nav-bar1">
+            <a href="Home.html"><img src="Logo-removebg-preview (1).png" width="230px" height="100px" class="logo" alt="Medicare Plus Logo"></a>
+            <div class="right-side">
+            <form id="searchForm">
+                <input type="text" placeholder="Search anything you want here..." id="search" name="search"/> <i class="fa-solid fa-magnifying-glass" id="search-icon" onclick="searchB()"></i>
+            </form>
+            <div class="upper-nav">
+            <a href="health.html">Health Blogs & Tips</a>
+            <a href="register.html">Patient Registration</a>
+            <a href="#">Instructions</a>
+            </div>
+       <button class="login-btn">
+       <span> <i class="fa-solid fa-user"></i>&nbsp;&nbsp;Login</span>
+       </button>
+</div>
+        </nav>
+        <script>
+           const input = document.getElementById("search");
+           const form = document.getElementById("searchForm");
+           const searchIcon = document.getElementById("search-icon");
+
+
+            function searchB() {
+                if (input.value.trim() === "Mayo") {
+                    alert("Welcome to Mayo Clinic");
+                } else {
+                    alert("No results found for keyword " + input.value);
+                }
+            }
+
+
+            searchIcon.addEventListener("click", searchB);
+
+            
+            form.addEventListener("submit", function(e) {
+                e.preventDefault();  
+                searchB();           
+            });
+
+
+
+
+        </script>
+
+        
+
+    <nav class="navbar2">
+        <ul>
+            
+            <li class="about"><a href="about.html">What is <span class="Medicare">Medicare <span class="Plus">Plus</span></a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="doctor.html"   style="border-bottom: 4px solid #0076ba;color: #0076ba;">Doctor Details</a></li>
+            <li><a href="appointment.html">Appointment Details</a></li>
+            <li><a href="reports.html">Medical Reports</a></li>
+
+            
+            
+        </ul>
+    </nav>
+  
+    </header>
+
+        <section>
+        <div class="sec-img">
+        <img src="doctors.jpg" width="100%" height="560px">
+         <div class="about-overlay">
+                 
+                <p>
+                     Healing Hands and Trusted Minds
+                </p>
+            </div>
+        </div>
+    </section>
+<br>
+ 
+  <article class="services">
+    <h1> <span class="Medicare">Medicare</span> <span class="Plus">Plus</span> Doctors: Browse your specialist by category and expertise</h1>
+    <br>
+    <form id="form">
+   
+<select id="doctor-specialty" name="doctorSpecialty">
+  <option value="" selected disabled>— Choose Category and Expertise —</option>
+<optgroup label="Deafult">
+    <option value="all">
+        All
+    </option>
+</optgroup>
+  <!-- General Healthcare Services -->
+  <optgroup label="General healthcare services">
+    <option value="general-physician">
+      General Physicians
+    </option>
+    <option value="emergency-medicine">
+      Emergency Medicine Specialists
+    </option>
+  </optgroup>
+
+  <!-- Diagnosis & Laboratory -->
+  <optgroup label="Diagnosis & laboratory">
+    <option value="radiologist">
+      Radiologists
+    </option>
+    <option value="pathologist">
+      Pathologists
+    </option>
+  </optgroup>
+
+  <!-- Specialized Medical Services -->
+  <optgroup label="Specialized medical services">
+    <option value="cardiologist">
+      Cardiologists
+    </option>
+    <option value="pediatrician">
+      Pediatricians
+    </option>
+    <option value="orthopedist">
+      Orthopedist/Orthopedic Surgeons
+    </option>
+    <option value="gyne-ob">
+      Gynecology & Obstetrics Surgeons
+    </option>
+    <option value="neurologist">
+      Neurologists
+    </option>
+  </optgroup>
+
+  <!-- Surgical Services -->
+  <optgroup label="Surgical services">
+    <option value="general-surgeon">
+      General Surgeons
+    </option>
+    
+    <option value="cardiac-surgeon">
+      Cardiac Surgeons
+    </option>
+  </optgroup>
+
+  <!-- Pharmacy & Medical Services -->
+  <optgroup label="Pharmacy & medical services">
+    <option value="pharmacist">
+      Pharmacists
+    </option>
+    <option value="clinical-pharmacologist">
+      Clinical Pharmacologists
+    </option>
+  </optgroup>
+
+  <!-- Patient Support & Convenience -->
+  <optgroup label="Patient support & convenience">
+    <option value="family-physician">
+      Family Physicians
+    </option>
+    <option value="home-care-nurse">
+      Home Care Nurses
+    </option>
+  </optgroup>
+</select>
+    </form>
+
+<section id="doc-details">
+<!-- General Physicians -->
+<div class="cards" id="general">
+  <div class="doctor" id="GP">
+    <div class="img-bg"><img src="malith.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Malith Fernando</h2>
+    <p class="cardP">General Physician</p>
+    <p class="cardP">
+      <div class="stars"> 
+        <i class="fa-solid fa-star"></i> 
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 7 + Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Family Medicine)</p>
+    <p class="cardP">Lkr 7000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Fri, 9:00 AM - 5:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB chat-now-btn"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="GP">
+    <div class="img-bg"><img src="anura.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Anura Perera</h2>
+    <p class="cardP">General Physician</p>
+    <p class="cardP">
+      <div class="stars"> 
+        <i class="fa-solid fa-star"></i> 
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 10 + Years</p>
+    <p class="cardP">Qualification: MBBS, MD (General Medicine)</p>
+    <p class="cardP">Lkr 5000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 8:00 AM - 4:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="GP">
+    <div class="img-bg"><img src="suresh.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Suresh Gunawardana</h2>
+    <p class="cardP">General Physician</p>
+    <p class="cardP">
+      <div class="stars"> 
+        <i class="fa-solid fa-star"></i> 
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 + Years</p>
+    <p class="cardP">Qualification: MBBS, MD (General Medicine)</p>
+    <p class="cardP">Lkr 4500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu-Sat, 10:00 AM - 6:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+<!-- Emergency Medicine -->
+<div class="cards">
+  <div class="doctor" id="EM">
+    <div class="img-bg"><img src="kavindu.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Kavindu Senanayake</h2>
+    <p class="cardP">Emergency Medicine</p>
+    <p class="cardP">
+      <div class="stars"> 
+        <i class="fa-solid fa-star"></i> 
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 9 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Emergency Medicine)</p>
+    <p class="cardP">Lkr 7500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: 24/7 Emergency Service</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="EM">
+    <div class="img-bg"><img src="dinithi.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Dinithi Jayasekara</h2>
+    <p class="cardP">Emergency Medicine</p>
+    <p class="cardP">
+      <div class="stars"> 
+        <i class="fa-solid fa-star"></i> 
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 7 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Emergency Medicine)</p>
+    <p class="cardP">Lkr 5200 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Sat, 8:00 AM - 8:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="EM">
+    <div class="img-bg"><img src="nisal.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Nisal Weerasinghe</h2>
+    <p class="cardP">Emergency Medicine</p>
+    <p class="cardP">
+      <div class="stars"> 
+        <i class="fa-solid fa-star"></i> 
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 6 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Emergency Care</p>
+    <p class="cardP">Lkr 6000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Fri, 7:00 AM - 7:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+<!-- Radiologists -->
+<div class="cards">
+  <div class="doctor" id="RA">
+    <div class="img-bg"><img src="harsha.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Harsha Wijesinghe</h2>
+    <p class="cardP">Radiologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 8 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Radiology)</p>
+    <p class="cardP">Lkr 4000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 8:00 AM - 5:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="RA">
+    <div class="img-bg"><img src="chathura.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Chathura Perera</h2>
+    <p class="cardP">Radiologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 6 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Imaging</p>
+    <p class="cardP">Lkr 5000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 9:00 AM - 4:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="RA">
+    <div class="img-bg"><img src="nadeesha.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Nadeesha Silva</h2>
+    <p class="cardP">Radiologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: MBBS</p>
+    <p class="cardP">Lkr 3000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Unavailable</p>
+    <button class="cardB" disabled><span>Unavailable</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+
+<div class="cards">
+  <div class="doctor" id="PA">
+    <div class="img-bg"><img src="ruwan.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Ruwan Jayasuriya</h2>
+    <p class="cardP">Pathologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 9 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Pathology)</p>
+    <p class="cardP">Lkr 5000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 9:00 AM - 3:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="PA">
+    <div class="img-bg"><img src="ishara.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Ishara Fernando</h2>
+    <p class="cardP">Pathologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 7 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Pathology</p>
+    <p class="cardP">Lkr 6000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Unavailable</p>
+    <button class="cardB" disabled><span>Unavailable</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="PA">
+    <div class="img-bg"><img src="amal.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Amal Perera</h2>
+    <p class="cardP">Pathologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: MBBS</p>
+    <p class="cardP">Lkr 2000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 10:00 AM - 2:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="doctor" id="CA">
+    <div class="img-bg"><img src="kasun.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Kasun Silva</h2>
+    <p class="cardP">Cardiologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 8 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Cardiology)</p>
+    <p class="cardP">Lkr 2500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 9:00 AM - 2:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="CA">
+    <div class="img-bg"><img src="dilshan.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Dilshan Perera</h2>
+    <p class="cardP">Cardiologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 6 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Cardiology</p>
+    <p class="cardP">Lkr 5000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 10:00 AM - 3:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="CA">
+    <div class="img-bg"><img src="nimesh.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Nimesh Fernando</h2>
+    <p class="cardP">Cardiologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: MBBS</p>
+    <p class="cardP">Lkr 3000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Fri, 9:00 AM - 1:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="cards">
+  <div class="doctor" id="PRED">
+    <div class="img-bg"><img src="samadhi.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Samadhi Jayawardena</h2>
+    <p class="cardP">Pediatrician</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 10 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Pediatrics)</p>
+    <p class="cardP">Lkr 7800 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 9:00 AM - 3:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="PRED">
+    <div class="img-bg"><img src="tharindu.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Tharindu Silva</h2>
+    <p class="cardP">Pediatrician</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 7 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Child Health</p>
+    <p class="cardP">Lkr 3500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 10:00 AM - 2:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="PRED">
+    <div class="img-bg"><img src="saduni.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Sanduni Perera</h2>
+    <p class="cardP">Pediatrician</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: MBBS</p>
+    <p class="cardP">Lkr 2800 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Fri, 9:30 AM - 1:30 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+<!-- Orthopedists -->
+<div class="cards">
+  <div class="doctor" id="OTHO">
+    <div class="img-bg"><img src="nuwan.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Nuwan Perera</h2>
+    <p class="cardP">Orthopedic Surgeon</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 8 Years</p>
+    <p class="cardP">Qualification: MBBS, MS (Orthopedics)</p>
+    <p class="cardP">Lkr 4500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 8:00 AM - 4:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="OTHO">
+    <div class="img-bg"><img src="pavithra.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Pavithra Silva</h2>
+    <p class="cardP">Orthopedic Surgeon</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 6 Years</p>
+    <p class="cardP">Qualification: MBBS</p>
+    <p class="cardP">Lkr 2300 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 10:00 AM - 2:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="OTHO">
+    <div class="img-bg"><img src="tharuka.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Tharuka Fernando</h2>
+    <p class="cardP">Orthopedic Surgeon</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Orthopedics</p>
+    <p class="cardP">Lkr 3500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Fri, 9:00 AM - 3:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+
+
+
+
+<!-- Gynecology & Obstetrics -->
+<div class="cards">
+  <div class="doctor" id="GOS">
+    <div class="img-bg"><img src="shashika.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Shashika Fernando</h2>
+    <p class="cardP">Gynecologist & Obstetrics Surgeon</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 9 Years</p>
+    <p class="cardP">Qualification: MD (Obstetrics & Gynecology)</p>
+    <p class="cardP">Lkr 3500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 9:00 AM - 3:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="GOS">
+    <div class="img-bg"><img src="isuri.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Isuri Perera</h2>
+    <p class="cardP">Gynecologist & Obstetrics Surgeon</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 7 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Gynecology</p>
+    <p class="cardP">Lkr 2000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu-Sat, 10:00 AM - 2:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="NEO">
+    <div class="img-bg"><img src="sadun.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Sandun Jayawardena</h2>
+    <p class="cardP">Neurologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 8 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Neurology)</p>
+    <p class="cardP">Lkr 4000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Thu, 11:00 AM - 5:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+  
+<div class="cards">
+
+  <div class="doctor" id="NEO">
+    <div class="img-bg"><img src="amila.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Amila Perera</h2>
+    <p class="cardP">Neurologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 6 Years</p>
+    <p class="cardP">Qualification: MBBS, Diploma in Neurology</p>
+    <p class="cardP">Lkr 2000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 9:00 AM - 2:00 PM</p>
+    <button class="cardB" id="amila" disabled><span>Unavailable</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="NEO">
+    <div class="img-bg"><img src="hasitha.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Hasitha Silva</h2>
+    <p class="cardP">Neurologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: MBBS</p>
+    <p class="cardP">Lkr 3500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 10:00 AM - 4:00 PM</p>
+    <button class="cardB" disabled><span>Unavailable</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="GS">
+    <div class="img-bg"><img src="danushka.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Dhanushka Fernando</h2>
+    <p class="cardP">General Surgeon</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 9 Years</p>
+    <p class="cardP">Qualification: MBBS, MS (Surgery)</p>
+    <p class="cardP">Lkr 3800 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Fri, 8:30 AM - 5:00 PM</p>
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+</div>
+
+
+
+<div class="cards" id="CS">
+  <div class="doctor" id="CS">
+    <div class="img-bg"><img src="chathura.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Chanuka Perera</h2>
+    <p class="cardP">Cardiac Surgeon</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 7 Years</p>
+    <p class="cardP">Qualification: MBBS, MS (Cardiac Surgery)</p>
+    <p class="cardP">Lkr 3000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 9:00 AM - 3:00 PM</p> <!-- Added -->
+    <button class="cardB" disabled><span>Unavailable</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+
+
+  <div class="doctor" id="PHAR">
+    <div class="img-bg"><img src="kalpana.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Kalpana Silva</h2>
+    <p class="cardP">Pharmacist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: BPharm</p>
+    <p class="cardP">Lkr 1500 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 10:00 AM - 4:00 PM</p> <!-- Added -->
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <!-- Patient Support & Convenience -->
+  <div class="doctor" id="FP">
+    <div class="img-bg"><img src="praveen.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Praveen Fernando</h2>
+    <p class="cardP">Family Physician</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 6 Years</p>
+    <p class="cardP">Qualification: MBBS, MD (Family Medicine)</p>
+    <p class="cardP">Lkr 8000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Fri, 8:30 AM - 5:30 PM</p> <!-- Added -->
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+
+</div>
+<div class="cards">
+  <div class="doctor" id="HCN">
+    <div class="img-bg"><img src="nethumi.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Nethmi Perera</h2>
+    <p class="cardP">Home Care Nurse</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 5 Years</p>
+    <p class="cardP">Qualification: Nursing Degree</p>
+    <p class="cardP">Lkr 10000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Mon-Wed-Fri, 9:00 AM - 5:00 PM</p> <!-- Added -->
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="HCN">
+    <div class="img-bg"><img src="chalaksha.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Chalaksha De Silva</h2>
+    <p class="cardP">Home Care Nurse</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 7 Years</p>
+    <p class="cardP">Qualification: Nursing Degree at SLIIT</p>
+    <p class="cardP">Lkr 12000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Tue-Thu, 11:00 AM - 7:00 PM</p> <!-- Added -->
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+
+  <div class="doctor" id="CP">
+    <div class="img-bg"><img src="chamath.jpg" width="200px" height="200px" alt="doctor image"></div>
+    <h2 class="cardH">Dr. Srinji</h2>
+    <p class="cardP">Clinical Pharmacologist</p>
+    <p class="cardP">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-stroke"></i>
+      </div>
+    </p>
+    <p class="cardP">Experience: 6 Years</p>
+    <p class="cardP">Qualification: MSc Clinical Pharmacology</p>
+    <p class="cardP">Lkr 3000 per &nbsp;<i class="fa-solid fa-user"></i></p>
+    <p class="availability">Available: Sat-Sun, 8:00 AM - 4:00 PM</p> <!-- Added -->
+    <button class="cardB"><span>Book Appointment</span></button>
+    <button class="cardB"><span>Chat Now</span></button>
+  </div>
+</div>
+
+
+</section>
+  </article>
+  <br><br>
+
+
+
+
+<!-- Chat Widget -->
+<div class="chat-widget">
+    <button class="chat-toggle" id="chatToggle"><span>
+        <i class="fa-solid fa-comments"></i></span>
+    </button>
+    
+    <div class="chat-container" id="chatContainer">
+        <div class="chat-header">
+            <h3>Chat with <span id="currentDoctorName">Our Doctor</span></h3>
+            <button class="close-chat" id="closeChat"><span>
+                <i class="fa-solid fa-times"></i></span>
+                
+            </button>
+        </div>
+        
+        <div class="chat-box" id="chatBox">
+            <!-- Messages will appear here -->
+        </div>
+        
+        <div class="chat-input-area">
+            <form class="chat-input-form" id="chatForm">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Type your message..." required>
+                <button type="submit" class="chat-send-btn"><span>
+                    <i class="fa-solid fa-paper-plane"></i></span>
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Doctor Selection Chat -->
+<div class="doctor-selection-chat">
+    <button class="doctor-selection-toggle" id="doctorSelectionToggle"><span>
+        <i class="fa-solid fa-user-doctor"></i></span>
+    </button>
+    
+    <div class="doctor-selection-container" id="doctorSelectionContainer">
+        <div class="doctor-selection-header">
+            <h3>Choose a Doctor to Chat</h3>
+            <button class="close-doctor-selection" id="closeDoctorSelection"><span>
+                <i class="fa-solid fa-times"></i></span>
+            </button>
+        </div>
+        
+        <div class="doctor-list-container" id="doctorListContainer">
+            <!-- Doctor list will be dynamically populated -->
+            <div class="no-chats-message" id="noChatsMessage">
+                <i class="fa-solid fa-comments" style="font-size: 40px; margin-bottom: 10px; opacity: 0.5;"></i>
+                <p>No chat history yet.<br>Select a doctor to start chatting.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script>
+// Doctor Selection Chat Functionality
+class DoctorSelectionChat {
+    constructor() {
+        this.isOpen = false;
+        this.allDoctors = this.getAllDoctors();
+        
+        this.initializeElements();
+        this.bindEvents();
+        this.loadDoctorList();
+    }
+    
+    initializeElements() {
+        this.doctorSelectionToggle = document.getElementById('doctorSelectionToggle');
+        this.doctorSelectionContainer = document.getElementById('doctorSelectionContainer');
+        this.closeDoctorSelection = document.getElementById('closeDoctorSelection');
+        this.doctorListContainer = document.getElementById('doctorListContainer');
+        this.noChatsMessage = document.getElementById('noChatsMessage');
+    }
+    
+    bindEvents() {
+        this.doctorSelectionToggle.addEventListener('click', () => this.toggleDoctorSelection());
+        this.closeDoctorSelection.addEventListener('click', () => this.closeDoctorSelectionWindow());
+        
+        // Close when clicking outside
+        document.addEventListener('click', (e) => {
+            if (this.isOpen && !this.doctorSelectionContainer.contains(e.target) && 
+                !this.doctorSelectionToggle.contains(e.target)) {
+                this.closeDoctorSelectionWindow();
+            }
+        });
+    }
+    
+    toggleDoctorSelection() {
+        if (this.isOpen) {
+            this.closeDoctorSelectionWindow();
+        } else {
+            this.openDoctorSelectionWindow();
+        }
+    }
+    
+    openDoctorSelectionWindow() {
+        this.doctorSelectionContainer.classList.add('active');
+        this.isOpen = true;
+        this.loadDoctorList();
+    }
+    
+    closeDoctorSelectionWindow() {
+        this.doctorSelectionContainer.classList.remove('active');
+        this.isOpen = false;
+    }
+    
+    // Get all doctors from the page
+    getAllDoctors() {
+        const doctors = [];
+        const doctorCards = document.querySelectorAll('.doctor');
+        
+        doctorCards.forEach(card => {
+            const nameElement = card.querySelector('.cardH');
+            const specialtyElement = card.querySelector('.cardP');
+            
+            if (nameElement && specialtyElement) {
+                const fullName = nameElement.textContent.trim();
+                const name = fullName.replace('Dr. ', '');
+                const specialty = Array.from(card.querySelectorAll('.cardP'))
+                    .find(p => !p.querySelector('.stars') && !p.textContent.includes('Experience') && 
+                          !p.textContent.includes('Qualification') && !p.textContent.includes('Lkr'))
+                    ?.textContent.trim() || 'General Physician';
+                
+                const image = card.querySelector('img');
+                const imageSrc = image ? image.src : 'default-doctor.jpg';
+                
+                doctors.push({
+                    fullName: fullName,
+                    name: name,
+                    specialty: specialty,
+                    image: imageSrc,
+                    id: name.toLowerCase().replace(/\s+/g, '-')
+                });
+            }
+        });
+        
+        return doctors;
+    }
+    
+    // Load and display doctor list with chat history
+    loadDoctorList() {
+        const savedChats = localStorage.getItem('medicare_chats');
+        const chats = savedChats ? JSON.parse(savedChats) : {};
+        
+        const doctorsWithChats = this.allDoctors.filter(doctor => 
+            chats[doctor.name] && chats[doctor.name].length > 0
+        );
+        
+        const doctorsWithoutChats = this.allDoctors.filter(doctor => 
+            !chats[doctor.name] || chats[doctor.name].length === 0
+        );
+        
+        this.doctorListContainer.innerHTML = '';
+        
+        if (doctorsWithChats.length === 0 && doctorsWithoutChats.length === 0) {
+            this.noChatsMessage.style.display = 'block';
+            this.doctorListContainer.appendChild(this.noChatsMessage);
+            return;
+        }
+        
+        this.noChatsMessage.style.display = 'none';
+        
+        // Show doctors with chat history first
+        doctorsWithChats.forEach(doctor => {
+            this.createDoctorListItem(doctor, chats[doctor.name], true);
+        });
+        
+        // Show doctors without chat history
+        doctorsWithoutChats.forEach(doctor => {
+            this.createDoctorListItem(doctor, null, false);
+        });
+    }
+    
+    createDoctorListItem(doctor, chatHistory, hasHistory) {
+        const listItem = document.createElement('div');
+        listItem.className = 'doctor-list-item';
+        listItem.setAttribute('data-doctor-name', doctor.name);
+        
+        const lastMessage = hasHistory ? 
+            chatHistory[chatHistory.length - 1].text : 
+            'Start new conversation';
+        
+        listItem.innerHTML = `
+            <img src="${doctor.image}" alt="${doctor.name}" class="doctor-avatar" 
+                 onerror="this.src='default-doctor.jpg'">
+            <div class="doctor-info">
+                <h4 class="doctor-name">${doctor.fullName}</h4>
+                <p class="doctor-specialty">${doctor.specialty}</p>
+                <p class="chat-preview">${lastMessage}</p>
+            </div>
+            ${hasHistory ? '<i class="fa-solid fa-comment" style="color: #0076ba; margin-left: 10px;"></i>' : ''}
+        `;
+        
+        listItem.addEventListener('click', () => {
+            this.selectDoctor(doctor.name);
+        });
+        
+        this.doctorListContainer.appendChild(listItem);
+    }
+    
+selectDoctor(doctorName) {
+    // Close doctor selection window
+    this.closeDoctorSelectionWindow();
+    
+    // Open the main chat widget with selected doctor
+    if (window.chatWidget) {
+        window.chatWidget.openWithDoctor(doctorName);
+    }
+}
+}
+
+// Initialize doctor selection chat when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    window.doctorSelectionChat = new DoctorSelectionChat();
+    
+    // Add click handler to the normal chat option in navigation or wherever it is
+    const normalChatOption = document.querySelector('a[href*="chat"], .chat-option, [data-chat-option]');
+    if (normalChatOption) {
+        normalChatOption.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (window.doctorSelectionChat) {
+                window.doctorSelectionChat.openDoctorSelectionWindow();
+            }
+        });
+    }
+});
+</script>
+
+
+
+
+
+
+
+  <script>
+// Doctor category filter functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const doctorSelect = document.getElementById('doctor-specialty');
+    const allCards = document.querySelectorAll('.cards');
+    const docDetailsSection = document.getElementById('doc-details');
+    
+    // Create a container for filtered results
+    const filteredContainer = document.createElement('div');
+    filteredContainer.className = 'filtered-cards';
+    filteredContainer.style.display = 'none';
+    
+    // Insert the filtered container after the form
+    const form = document.getElementById('form');
+    form.parentNode.insertBefore(filteredContainer, docDetailsSection);
+    
+    // Map of select values to card IDs
+    const specialtyMap = {
+        'all': 'all',
+        'general-physician': 'GP',
+        'emergency-medicine': 'EM',
+        'radiologist': 'RA',
+        'pathologist': 'PA',
+        'cardiologist': 'CA',
+        'pediatrician': 'PRED',
+        'orthopedist': 'OTHO',
+        'gyne-ob': 'GOS',
+        'neurologist': 'NEO',
+        'general-surgeon': 'GS',
+        'cardiac-surgeon': 'CS',
+        'pharmacist': 'PHAR',
+        'clinical-pharmacologist': 'CP',
+        'family-physician': 'FP',
+        'home-care-nurse': 'HCN'
+    };
+    
+    doctorSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        
+        if (selectedValue === 'all') {
+            // Show all cards in their original positions
+            filteredContainer.style.display = 'none';
+            allCards.forEach(card => {
+                card.style.display = 'flex';
+            });
+            // Scroll to doctor section
+            docDetailsSection.scrollIntoView({ behavior: 'smooth' });
+            return;
+        }
+        
+        const targetId = specialtyMap[selectedValue];
+        
+        if (!targetId) return;
+        
+        // Hide all original card containers
+        allCards.forEach(card => {
+            card.style.display = 'none';
+        });
+        
+        // Clear previous filtered results
+        filteredContainer.innerHTML = '';
+        filteredContainer.style.display = 'block';
+        
+        // Find all doctors with the matching specialty ID
+        const matchingDoctors = document.querySelectorAll(`.doctor#${targetId}`);
+        
+        if (matchingDoctors.length > 0) {
+            // Create a new container for the filtered doctors
+            const newCardsContainer = document.createElement('div');
+            newCardsContainer.className = 'cards filtered-cards-container';
+            newCardsContainer.style.display = 'flex';
+            newCardsContainer.style.flexWrap = 'wrap';
+            newCardsContainer.style.justifyContent = 'center';
+            newCardsContainer.style.gap = '20px';
+            
+            // Clone and append matching doctors
+            matchingDoctors.forEach(doctor => {
+                const doctorClone = doctor.cloneNode(true);
+                newCardsContainer.appendChild(doctorClone);
+            });
+            
+            filteredContainer.appendChild(newCardsContainer);
+            
+            // Scroll to the filtered results
+            filteredContainer.scrollIntoView({ behavior: 'smooth' });
+        } else {
+            filteredContainer.innerHTML = '<p style="text-align: center; padding: 40px; font-size: 18px; color: #666;">No doctors found for this specialty.</p>';
+        }
+    });
+    
+    // Add some CSS for the filtered container
+    const style = document.createElement('style');
+    style.textContent = `
+        .filtered-cards {
+            margin-top: 30px;
+            padding: 20px;
+        }
+        .filtered-cards-container .doctor {
+            margin: 10px;
+        }
+    `;
+    document.head.appendChild(style);
+});
+</script>
+
+<script>
+  // Select all buttons that have the text 'Unavailable'
+  const unavailableButtons = document.querySelectorAll('.cardB span');
+  const msg = document.getElementById("doc-msg");
+
+  unavailableButtons.forEach(button => {
+    if (button.textContent.trim().toLowerCase() === 'unavailable') {
+      button.parentElement.addEventListener('click', function(e) {
+        e.preventDefault(); // prevent any default action
+        
+      });
+    }
+    else if(button.textContent.trim().toLowerCase() === 'book appointment') {
+      button.parentElement.addEventListener('click', function(e) {
+        e.preventDefault(); // prevent any default action
+        window.location.href = "appointment.html";
+      });
+    }
+  });
+</script>
+<script>
+window.addEventListener("load", () => {
+    const hash = window.location.hash;
+    if (hash) {
+        const target = document.querySelector(hash);
+        if (target) {
+            // Wait a tiny bit to ensure page is fully rendered
+            setTimeout(() => {
+                target.scrollIntoView({ behavior: "smooth" });
+            }, 100);
+        }
+    }
+});
+</script>
+<!-- <script>
+// Add this script to your doctor.html file
+document.addEventListener('DOMContentLoaded', function() {
+    // Add click event to all "Chat Now" buttons
+    const chatButtons = document.querySelectorAll('.cardB');
+    
+    chatButtons.forEach(button => {
+        if (button.querySelector('span').textContent.trim() === 'Chat Now') {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Get doctor name from the card
+                const doctorCard = this.closest('.doctor');
+                const doctorName = doctorCard.querySelector('.cardH').textContent.replace('Dr. ', '');
+                
+                // Open chat page with doctor name as parameter
+                window.open(`chat.html?doctor=${encodeURIComponent(doctorName)}`, '_blank', 
+                    'width=500,height=700,scrollbars=no,resizable=no');
+            });
+        }
+    });
+});
+</script> -->
+<script>
+
+// Chat Widget Functionality - Single Implementation
+
+// Chat Widget Functionality - Single Implementation
+class ChatWidget {
+    constructor() {
+        this.currentDoctor = '';
+        this.chats = {};
+        this.isOpen = false;
+        
+        this.initializeElements();
+        this.bindEvents();
+        this.loadAllChatHistory();
+    }
+    
+    initializeElements() {
+        this.chatToggle = document.getElementById('chatToggle');
+        this.chatContainer = document.getElementById('chatContainer');
+        this.closeChat = document.getElementById('closeChat');
+        this.chatBox = document.getElementById('chatBox');
+        this.chatForm = document.getElementById('chatForm');
+        this.chatInput = document.getElementById('chatInput');
+        this.doctorNameElement = document.getElementById('currentDoctorName');
+    }
+    
+    bindEvents() {
+        // Chat toggle button
+        if (this.chatToggle) {
+            this.chatToggle.addEventListener('click', () => this.toggleChat());
+        }
+        
+        // Close chat button
+        if (this.closeChat) {
+            this.closeChat.addEventListener('click', () => this.closeChatWindow());
+        }
+        
+        // Chat form submission
+        if (this.chatForm) {
+            this.chatForm.addEventListener('submit', (e) => this.sendMessage(e));
+        }
+        
+        // Close chat when clicking outside
+        document.addEventListener('click', (e) => {
+            if (this.isOpen && this.chatContainer && !this.chatContainer.contains(e.target) && 
+                this.chatToggle && !this.chatToggle.contains(e.target)) {
+                this.closeChatWindow();
+            }
+        });
+    }
+    
+    toggleChat() {
+        if (this.isOpen) {
+            this.closeChatWindow();
+        } else {
+            this.openChatWindow();
+        }
+    }
+    
+    openChatWindow(doctorName = '') {
+        if (doctorName) {
+            this.currentDoctor = doctorName;
+            if (this.doctorNameElement) {
+                this.doctorNameElement.textContent = doctorName;
+            }
+        }
+        
+        if (this.chatContainer) {
+            this.chatContainer.classList.add('active');
+        }
+        this.isOpen = true;
+        this.loadChatHistory();
+        this.updateChatBox();
+        
+        setTimeout(() => {
+            if (this.chatInput) {
+                this.chatInput.focus();
+            }
+        }, 300);
+    }
+    
+    closeChatWindow() {
+        if (this.chatContainer) {
+            this.chatContainer.classList.remove('active');
+        }
+        this.isOpen = false;
+    }
+    
+    loadAllChatHistory() {
+        const savedChats = localStorage.getItem('medicare_chats');
+        if (savedChats) {
+            this.chats = JSON.parse(savedChats);
+        }
+    }
+    
+    loadChatHistory() {
+        if (!this.currentDoctor) return;
+        
+        if (!this.chats[this.currentDoctor]) {
+            this.chats[this.currentDoctor] = [{
+                sender: "doctor",
+                text: `Hello! I'm Dr. ${this.currentDoctor}. How can I help you today?`
+            }];
+            this.saveAllChatHistory();
+        }
+    }
+    
+    saveAllChatHistory() {
+        localStorage.setItem('medicare_chats', JSON.stringify(this.chats));
+    }
+    
+updateChatBox() {
+    if (!this.chatBox) return;
+    this.chatBox.innerHTML = '';
+
+    if (!this.currentDoctor) {
+        this.showNoDoctorMessage();
+        return;
+    }
+
+    if (!this.chats[this.currentDoctor]) return;
+
+    this.chats[this.currentDoctor].forEach(msg => {
+        const msgDiv = document.createElement('div');
+        msgDiv.className = `msg ${msg.sender}`;
+
+        // Format time (e.g., 3:45 PM)
+        const now = new Date();
+        const hours = now.getHours() % 12 || 12;
+        const minutes = now.getMinutes().toString().padStart(2, '0');
+        const ampm = now.getHours() >= 12 ? 'PM' : 'AM';
+        const timeStr = `${hours}:${minutes} ${ampm}`;
+
+        msgDiv.innerHTML = `
+            <div>${msg.text}</div>
+            <span class="timestamp">${timeStr}</span>
+        `;
+
+        this.chatBox.appendChild(msgDiv);
+    });
+
+    this.chatBox.scrollTop = this.chatBox.scrollHeight;
+}
+    
+    showNoDoctorMessage() {
+        const messageDiv = document.createElement('div');
+        messageDiv.className = 'no-doctor-message';
+        messageDiv.innerHTML = `
+            <div class="no-doctor-content">
+                <i class="fa-solid fa-user-doctor" style="font-size: 48px; color: #0076ba; margin-bottom: 15px;"></i>
+                <h3>No Doctor Selected</h3>
+                <p>Please choose a doctor from the doctor selection panel on the left side to start chatting.</p>
+                <button class="open-doctor-selection-btn" id="openDoctorSelectionBtn" onclick = "list()"><span>
+                    <i class="fa-solid fa-arrow-left"></i> Open Doctor Selection
+                </button></span>
+            </div>
+        `;
+        
+        this.chatBox.appendChild(messageDiv);
+        
+        // Add event listener to the button
+        const openBtn = document.getElementById('openDoctorSelectionBtn');
+        if (openBtn) {
+            openBtn.addEventListener('click', () => {
+                if (window.doctorSelectionChat) {
+                    this.closeChatWindow();
+                    window.doctorSelectionChat.openDoctorSelectionWindow();
+                }
+            });
+        }
+    }
+    
+    sendMessage(e) {
+        e.preventDefault();
+        
+        // Check if no doctor is selected
+        if (!this.currentDoctor) {
+            alert("Please select a doctor first from the doctor selection panel.");
+            return;
+        }
+        
+        if (!this.chatInput) return;
+        const message = this.chatInput.value.trim();
+        if (!message || !this.currentDoctor) return;
+        
+        // Add patient message
+        this.chats[this.currentDoctor].push({
+            sender: "patient",
+            text: message
+        });
+        
+        this.saveAllChatHistory();
+        this.updateChatBox();
+        this.chatInput.value = '';
+        
+        // Simulate doctor reply
+       // Inside sendMessage function, replace the setTimeout block with this:
+setTimeout(() => {
+    const now = new Date();
+    const hours = now.getHours() % 12 || 12;
+    const minutes = now.getMinutes().toString().padStart(2, '0');
+    const ampm = now.getHours() >= 12 ? 'PM' : 'AM';
+    const timeStr = `${hours}:${minutes} ${ampm}`;
+    
+
+    this.chats[this.currentDoctor].push({
+        sender: "doctor",
+        text: "Thank you for your message. I'll get back to you as soon as possible. For urgent matters, please call our emergency line."
+    });
+    this.saveAllChatHistory();
+
+    // Rebuild chat with updated timestamps
+    this.updateChatBox();
+}, 1500);
+
+    }
+    
+    
+    // Method to open chat with specific doctor
+    openWithDoctor(doctorName) {
+        this.currentDoctor = doctorName;
+        if (this.doctorNameElement) {
+            this.doctorNameElement.textContent = doctorName;
+        }
+        this.openChatWindow(doctorName);
+    }
+}
+
+// Initialize chat widget when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    // Create global chatWidget instance
+    window.chatWidget = new ChatWidget();
+    
+    // Remove any existing duplicate chat button handlers
+    const chatButtons = document.querySelectorAll('.cardB');
+    
+    chatButtons.forEach(button => {
+        // Remove any existing click listeners
+        const newButton = button.cloneNode(true);
+        button.parentNode.replaceChild(newButton, button);
+        
+        // Add new click handler
+        if (newButton.querySelector('span') && newButton.querySelector('span').textContent.trim() === 'Chat Now') {
+            newButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                // Get doctor name from the card
+                const doctorCard = this.closest('.doctor');
+                const doctorNameElement = doctorCard.querySelector('.cardH');
+                
+                if (doctorNameElement) {
+                    const doctorName = doctorNameElement.textContent.replace('Dr. ', '');
+                    
+                    // Open chat widget with the specific doctor
+                    if (window.chatWidget) {
+                        window.chatWidget.openWithDoctor(doctorName);
+                    }
+                }
+            });
+        }
+    });
+});
+</script>
+<script>
+  function list(){
+    window.location.href = "doctor.html#doctorSelectionContainer";
+  }
+</script>
+
+  
+<div class="social-media"><div class="media"><i class="fa-brands fa-youtube"></i> <i class="fa-brands fa-facebook-f"></i> <i class="fa-brands fa-instagram"></i> <i class="fa-brands fa-tiktok"></i><i class="fa-brands fa-whatsapp"></i></div></div> 
+<br><br>
+<footer>
+     <div class="footer-content">
+      <div class="medicare-content"><h1><a href="Home.html"> Medicare Plus</a></h1>
+      <p>Medicare Plus Health Care is committed to providing reliable, compassionate, and high-quality medical services. We ensure every patient receives the best 
+        care and support for a healthier tomorrow.
+       <br>
+        <!-- <button class="reg-f"><span>Register Now</span></button> -->
+    </p>
+      
+
+
+     </div>
+     <div class="f-nav"><p>Navigations</p>
+        <div class="nav-list">
+        <ul>
+            <li><a href="about.html">What is Medicare Plus</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="doctor.html">Doctor Details</a></li>
+            <li><a href="appointment.html">Appointment Details</a></li>
+            <li><a href="report.html">Medical Reports</a></li>
+            
+        </ul>
+        <ul>
+              <li><a href="health.html">Health & Blog Tips</a></li>
+            <li><a href="patient.html">Patient Registration</a></li>
+            <li><a href="#">Instructions</a></li>
+            <li><a href="privacy.html">Privacy and Policy</a></li>
+            <li><a href="terms.html">Terms and Services</a></li>
+
+           
+            
+        </ul>
+        </div>
+     </div>
+    
+     <div class="contact">
+        <h2>Reach us Below</h2>
+        <p><i class='fas fa-map-marker-alt'></i> No 102/1 Main Street Kandy<br><br>
+        <i class='fas fa-map-marker-alt'></i> No 82 King Street Colombo<br><br>
+        <i class="fa-solid fa-phone"></i> 081 426 7751 / 081 741 6747<br><br>
+        <a href="#"><i class="fa-solid fa-envelope"></i> MedicarePlus02@gmail.com</p></a> <br><br>
+     </div>
+     
+
+     </div>
+     <div class="line"></div>
+<div class="lst-footer"><p>&copy; 2025 Medicare Plus Private Health Care Center  All Right Reserved.</p></div>
+</footer>
+
+
+
+
+
+
+
+</body>
+</html>

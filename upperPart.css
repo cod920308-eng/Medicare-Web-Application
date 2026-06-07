@@ -1,0 +1,816 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    margin-left: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Make login-btn styles more specific to override general button styles */
+.login-btn {
+    height: 40px;
+    width: auto;
+    min-width: 100px;
+    padding: 0 15px;
+    margin-top: 55px;
+    margin-right: 20px;
+    border-radius: 12px;
+    color: #0076ba;
+    cursor: pointer;
+    border: 3px solid #0076ba;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: relative;
+    
+    background: transparent;
+    overflow: hidden;
+    transition: color 0.4s ease, border-color 0.4s ease;
+}
+
+.login-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0076ba;
+    transform: translateX(-100%);
+    transition: transform 0.4s ease;
+    z-index: 0;
+}
+
+.login-btn:hover::before {
+    transform: translateX(0);
+}
+
+.login-btn:not(:hover)::before {
+    transform: translateX(-100%);
+}
+
+.login-btn > span {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px;
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.login-btn i {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 18px !important;
+    line-height: 1 !important;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+
+.login-btn i.fa-user-circle {
+    font-size: 18px !important;
+    line-height: 1 !important;
+}
+
+.login-btn #login {
+    display: inline-flex !important;
+    align-items: center !important;
+    line-height: 1 !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.login-btn:hover {
+    color: white !important;
+    font-weight: bold;
+    
+    
+}
+
+.nav-bar1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#search-icon {
+    position: absolute;
+    right: 15px;
+    padding-top: 0px;
+    color: #0076ba;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 19px;
+}
+
+input {
+    width: 450px;
+    position: relative;
+    height: 35px;
+    padding-left: 35px;
+    border: 2px solid #0076ba;
+    font-size: 15px;
+    border-radius: 15px;
+}
+
+input::placeholder {
+    color: #555;
+    font-size: 15px;
+    font-family: Roboto, sans-serif;
+}
+
+input:focus {
+    outline: none;
+}
+
+.nav-bar1 form {
+    position: absolute;
+    left: 48%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    margin-top: 55px;
+}
+
+.right-side {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar2 ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.navbar2 a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 545;
+    font-size: 20.5px;
+    font-family: Roboto, sans-serif;
+}
+
+.navbar2 a:hover {
+    border-bottom: 4px solid #0076ba;
+    color: #0076ba;
+}
+
+.navbar2 a:hover .Plus {
+    color: #0076ba;
+}
+
+.Plus {
+    color: #65af56;
+}
+
+.Medicare {
+    color: #0076ba;
+}
+
+.upper-nav {
+    display: flex;
+    gap: 25px;
+    margin-top: 65px;
+}
+
+.upper-nav a {
+    text-decoration: none;
+    font-family: Roboto, sans-serif;
+    color: #555;
+    font-size: 15px;
+}
+
+.upper-nav a:hover {
+    color: #0076ba;
+}
+
+.span-p {
+    color: #65af56;
+}
+
+/* General button styles - but login-btn will override */
+button {
+    position: relative;
+    display: inline-block;
+    font-size: 16px;
+    color: white;
+    background: transparent;
+    cursor: pointer;
+    overflow: hidden;
+    transition: color 0.4s ease, border-color 0.4s ease;
+}
+
+button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0076ba;
+    transform: translateX(-100%);
+    transition: transform 0.4s ease;
+    z-index: 0;
+}
+
+button:hover::before {
+    transform: translateX(0);
+}
+
+button:not(:hover)::before {
+    transform: translateX(-100%);
+}
+
+button span {
+    position: relative;
+    z-index: 1;
+}
+
+button:hover {
+    font-weight: bold;
+    color: white;
+}
+
+/* Rest of your CSS remains the same */
+.about-overlay p {
+    font-size: 56px;
+    font-family: Source Sans Pro, Roboto, sans-serif;
+    color: white;
+    font-weight: 900;
+    text-align: center;
+    margin: 0;
+    height: auto;
+    width: auto;
+}
+
+.about-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.778), rgba(0, 0, 0, 0));
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 120px;
+}
+
+.sec-img {
+    height: auto;
+    width: 100%;
+    position: relative;
+}
+
+/*footer css*/
+footer {
+    font-family: Roboto, sans-serif;
+}
+
+.footer-content {
+    justify-self: center;
+    display: flex;
+    gap: 80px;
+    max-width: 95%;
+    margin-bottom: 0px;
+}
+
+.medicare-content p {
+    width: 450px;
+    color: #555;
+    margin-top: 10px;
+    line-height: 1.4;
+}
+
+.media {
+    display: flex;
+    gap: 50px;
+    font-size: 45px;
+    color: #555;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.media i:hover {
+    color: #0076ba;
+}
+
+.social-media {
+    background-color: #f5f5f5;
+    width: 100%;
+    height: 80px;
+}
+
+.social-media i {
+    cursor: pointer;
+}
+
+footer h1 {
+    color: #555;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+footer h1 a {
+    text-decoration: none;
+    color: #555;
+}
+
+.f-nav {
+    color: #555;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-list {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-list ul {
+    list-style: none;
+    font-size: 17px;
+    color: #555;
+    font-weight: normal;
+    margin-top: 10px;
+    line-height: 1.9;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.nav-list ul li a {
+    text-decoration: none;
+    color: #555;
+}
+
+.footer-content ul li a:hover {
+    color: #0076ba;
+}
+
+.nav-list ul li {
+    cursor: pointer;
+}
+
+.f-nav p {
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.contact p {
+    font-family: Roboto, sans-serif;
+    color: #555;
+    margin-top: 10px;
+}
+
+.contact h2 {
+    font-size: 25px;
+    color: #555;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #555;
+}
+
+.contact a:hover {
+    color: #0076ba;
+}
+
+.medicare-content h1 {
+    font-size: 25px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.line {
+    width: 78%;
+    justify-self: center;
+    height: 2px;
+    background-color: #5555554f;
+    margin-bottom: 0px;
+}
+
+.reg-f {
+    color: #555;
+    border: 2px solid #555;
+    width: 150px;
+    height: 35px;
+    border-radius: 12px;
+    margin-top: 45px;
+}
+
+.reg-f:hover {
+    border-color: #0076ba;
+}
+
+.lst-footer p {
+    font-family: Roboto, sans-serif;
+    justify-content: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.lst-footer {
+    width: 100%;
+    background-color: #f5f5f5;
+    height: 80px;
+    margin-top: 0px;
+}
+
+#overlay {
+  position: fixed;
+  display: none;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(3px);
+  z-index: 100;
+}
+
+/* Modal base */
+.modal {
+  position: fixed;
+  display: none;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background: #fff;
+  width: 450px;
+  max-width: 90%;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 25px rgba(0,0,0,0.25);
+  opacity: 0;
+  z-index: 101;
+  transition: 0.25s ease;
+  max-height: 500px;
+  overflow-y: scroll;
+  font-family: Roboto, sans-serif;
+  color: #555;
+  scrollbar-width: thin;
+
+}
+.modal h3{
+    color: #0076ba;
+}
+/* Active modal */
+.modal.active {
+  display: block;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Close (X) */
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 34px;
+  color: #555;
+  
+}
+
+.close:hover {
+  color: #000;
+}
+
+/* Footer links */
+.footer-link {
+  color: #3a8ef6;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+#overlay {
+    position: fixed;
+    display: none;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(3px);
+    z-index: 100;
+}
+
+/* Modal base */
+.modal {
+    position: fixed;
+    display: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    background: #fff;
+    width: 450px;
+    max-width: 90%;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.25);
+    opacity: 0;
+    z-index: 101;
+    transition: 0.25s ease;
+    max-height: 500px;
+    overflow-y: scroll;
+    font-family: Roboto, sans-serif;
+    color: #555;
+}
+
+.modal h3 {
+    color: #0076ba;
+}
+
+/* Active modal */
+.modal.active {
+    display: block;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* Close (X) */
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 34px;
+    color: #555;
+}
+
+.close:hover {
+    color: #000;
+}
+
+/* Footer links */
+.footer-link {
+    color: #3a8ef6;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.modal#instructionsModal {
+    position: fixed;
+    display: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    background: #fff;
+    width: 650px;
+    max-width: 90%;
+    padding: 0;
+    border-radius: 12px;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.25);
+    opacity: 0;
+    z-index: 101;
+    transition: 0.25s ease;
+    max-height: 85vh;
+    overflow-y: scroll;
+    font-family: Roboto, sans-serif;
+    color: #555;
+}
+
+.modal#instructionsModal.active {
+    display: block;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.instructions-header {
+    background: linear-gradient(135deg, #0076ba 0%, #005a8f 100%);
+    color: white;
+    padding: 25px 30px;
+    border-radius: 12px 12px 0 0;
+    position: relative;
+}
+
+.instructions-header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.instructions-header h2 i {
+    font-size: 28px;
+}
+
+.instructions-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: white;
+    font-size: 34px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.instructions-close:hover {
+    color: #e0e0e0;
+}
+
+.instructions-body {
+    padding: 30px;
+}
+
+.instruction-intro {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border-left: 4px solid #0076ba;
+}
+
+.instruction-intro p {
+    margin: 0;
+    color: #333;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.instructions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.instruction-item {
+    background: white;
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #0076ba;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.instruction-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0, 118, 186, 0.2);
+}
+
+.instruction-number {
+    background: linear-gradient(135deg, #0076ba 0%, #005a8f 100%);
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.instruction-text {
+    flex: 1;
+}
+
+.instruction-text strong {
+    color: #0076ba;
+    font-size: 16px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.instruction-text p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.instructions-footer {
+    background: #f8f9fa;
+    padding: 20px 30px;
+    border-radius: 0 0 12px 12px;
+    text-align: center;
+    border-top: 1px solid #e0e0e0;
+}
+
+.instructions-footer p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.instructions-footer i {
+    color: #0076ba;
+    margin-right: 8px;
+}
+
+/* Scrollbar Styling */
+.modal#instructionsModal::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal#instructionsModal::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.modal#instructionsModal::-webkit-scrollbar-thumb {
+    background: #0076ba;
+    border-radius: 10px;
+}
+
+.modal#instructionsModal::-webkit-scrollbar-thumb:hover {
+    background: #005a8f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal#instructionsModal {
+        width: 95%;
+        max-height: 90vh;
+    }
+
+    .instructions-header {
+        padding: 20px;
+    }
+
+    .instructions-header h2 {
+        font-size: 22px;
+    }
+
+    .instructions-body {
+        padding: 20px;
+    }
+
+    .instruction-item {
+        padding: 15px;
+    }
+
+    .instruction-text strong {
+        font-size: 15px;
+    }
+    /* Inside @media (max-width: 768px) */
+
+/* Hide desktop search and login on mobile */
+.desktop-search {
+    display: none !important;
+}
+
+.desktop-login {
+    display: none !important;
+}
+
+/* Hide the entire right-side on mobile */
+.right-side {
+    display: none !important;
+}
+
+/* Show mobile search in menu */
+.mobile-search-container {
+    padding: 20px 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.mobile-search-container form {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.mobile-search-container input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 12px 15px;
+    font-size: 14px;
+    width: 100%;
+}
+
+.mobile-search-container button {
+    background: #0076ba;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    cursor: pointer;
+}
+
+.mobile-search-container button i {
+    font-size: 16px;
+}
+
+/* Adjust mobile menu for search bar */
+.mobile-menu {
+    padding-top: 60px; /* Reduced because search bar is inside */
+}
+}
